@@ -19,6 +19,14 @@
 | Intel Mac | 動くように作っていますが、**実機では検証していません** |
 | Windows | 対応していません。公開の予定もありません |
 
+## Lyricon II もできました
+
+![Lyricon II の画面](images/screenshot-lyricon2.png)
+
+**[Lyricon II Modeling Synthesizer をダウンロード（Mac用、version 0.1）](download/Lyricon2-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
+
+対応するMac、起動のしかた、利用の条件は、下のLyricon I版と同じです。
+
 ## 起動のしかた
 
 このアプリはAppleの公証を受けていないため、**最初の1回だけ**次の操作が必要です。
@@ -73,6 +81,8 @@ A software synthesizer for Mac that models the 1970s **Lyricon I** wind synthesi
 **[Download the latest version (Mac, version 0.1)](download/Lyricon1-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
+
+**Lyricon II is ready too: [download Lyricon II Modeling Synthesizer (Mac, version 0.1)](download/Lyricon2-Modeling-Synthesizer-0.1-mac.zip?raw=true).** Requirements, first launch and terms are the same.
 
 **First launch.** The app is not notarized by Apple, so you need to allow it once:
 

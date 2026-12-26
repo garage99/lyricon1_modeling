@@ -7,6 +7,7 @@
 ### アプリ
 
 - version 0.1 を公開（Mac用）
+- Lyricon II Modeling Synthesizer version 0.1 を公開（Mac用）
 
 ### 説明書（50ページになりました）
 
