@@ -8,7 +8,7 @@
 
 ## ダウンロード
 
-**[最新版をダウンロード（Mac用、version 0.1）](download/Lyricon1-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
+**[最新版をダウンロード（Mac用、version 0.1）](download/Lyricon1/Lyricon1-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
 
 押すと `Lyricon1-Modeling-Synthesizer-0.1-mac.zip` のダウンロードが始まります。
 
@@ -23,7 +23,7 @@
 
 ![Lyricon II の画面](images/screenshot-lyricon2.png)
 
-**[Lyricon II Modeling Synthesizer をダウンロード（Mac用、version 0.1）](download/Lyricon2-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
+**[Lyricon II Modeling Synthesizer をダウンロード（Mac用、version 0.1）](download/Lyricon2/Lyricon2-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
 
 対応するMac、起動のしかた、利用の条件は、下のLyricon I版と同じです。
 
@@ -78,11 +78,11 @@
 
 A software synthesizer for Mac that models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram. Play it with a wind controller or a MIDI keyboard. The app is shown in English unless your Mac is set to Japanese.
 
-**[Download the latest version (Mac, version 0.1)](download/Lyricon1-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
+**[Download the latest version (Mac, version 0.1)](download/Lyricon1/Lyricon1-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
 
-**Lyricon II is ready too: [download Lyricon II Modeling Synthesizer (Mac, version 0.1)](download/Lyricon2-Modeling-Synthesizer-0.1-mac.zip?raw=true).** Requirements, first launch and terms are the same.
+**Lyricon II is ready too: [download Lyricon II Modeling Synthesizer (Mac, version 0.1)](download/Lyricon2/Lyricon2-Modeling-Synthesizer-0.1-mac.zip?raw=true).** Requirements, first launch and terms are the same.
 
 **First launch.** The app is not notarized by Apple, so you need to allow it once:
 
