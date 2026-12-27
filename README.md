@@ -4,7 +4,7 @@
 
 [English](#english)
 
-アプリの名前は、version 0.2で「1」と「2」に変わりました。
+アプリの名前は、version 0.2で「1」と「2」に変わりました。以前の名前は、使ってよいかどうか権利関係を確認しているところです。確認が終わるまでの仮の名前なので、また変わることがあります。
 
 ![1 の画面](images/screenshot.png)
 
@@ -93,7 +93,9 @@ Software synthesizers for Mac: "**1**" models a 1970s wind synthesizer (Computon
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
 
-**Updating from version 0.1.** The apps were renamed to "1" and "2" in version 0.2. The 0.1 app stays on your Mac under its old name, so quit it and move it to the Trash. Your saved presets and settings carry over. If another app sends MIDI to it, choose `1 Modeling Synthesizer` or `2 Modeling Synthesizer` as the destination again. From 0.2 on, the app checks for a new version at startup and shows what changed, with a button to this page.
+**About the names.** In version 0.2 the apps were renamed to "1" and "2". These are temporary names while we check whether we have the right to use the previous name, so they may change again.
+
+**Updating from version 0.1.** The 0.1 app stays on your Mac under its old name, so quit it and move it to the Trash. Your saved presets and settings carry over. If another app sends MIDI to it, choose `1 Modeling Synthesizer` or `2 Modeling Synthesizer` as the destination again. From 0.2 on, the app checks for a new version at startup and shows what changed, with a button to this page.
 
 **First launch.** The app is not notarized by Apple, so you need to allow it once:
 

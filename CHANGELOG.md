@@ -14,6 +14,13 @@
   - アプリの名前を「2」に変えました
   - 音色「Elliot」と「Scott」を追加しました
   - 起動時に新しい版を確認する機能をつけました
+- 名前を変えた理由: 以前の名前を使ってよいか、権利関係を確認しているため。「1」「2」は確認が終わるまでの仮の名前です
+
+**English (version 0.2)**
+
+- "1": renamed to "1", new app icon, checks for a new version at startup
+- "2": renamed to "2", new presets Elliot and Scott, checks for a new version at startup
+- Why the names changed: we are checking whether we have the right to use the previous name. "1" and "2" are temporary names until then
 
 ### 説明書
 
