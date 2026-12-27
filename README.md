@@ -10,14 +10,15 @@
 
 ## ダウンロード
 
-**[「ModelingSynth1」をダウンロード（Mac用、version 0.2.1）](download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip?raw=true)**
+**[「ModelingSynth1」をダウンロード（Mac用、version 0.2.2）](download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip?raw=true)**
 
-**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.1）](download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip?raw=true)**
+**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.2）](download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip?raw=true)**
 
 押すとzipファイルのダウンロードが始まります。
 
 前の版も残してあります。
 
+- version 0.2.1: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip?raw=true)
 - version 0.2: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)
 
 | 項目 | 内容 |
@@ -71,6 +72,24 @@ version 0.2では、起動するたびに、聞かずに確認していました
 - **リップ:** 設定の「リップの入力」で、ピッチベンドかCCを選びます
 - **音の出口:** 設定の `Audio Output` で選びます
 - **音が止まらないとき:** `Panic` を押します
+- **CPUのメーター:** `Panic` の横に、音の計算の負荷が出ます（version 0.2.2から）。80%を超えると赤くなり、100%を超えると音が途切れます
+
+## 外部のMIDIつまみで動かす（ModelingSynth1）
+
+version 0.2.2から、Launch Control 3などのMIDIコントローラーで、画面のつまみを動かせます。コントローラー側を、**チャンネル16**の次のCC番号に設定してください。
+
+| CC | 番号の順に |
+|---|---|
+| 20〜27 | glissando, timbre, reed overtones, wind threshold, filter attack, timbre attack, portamento, loudness |
+| 30〜37 | w1, w.o. gain, w2, w3, w4, tone color threshold, tone color content, mixer |
+| 40〜47 | f1, f2, f3, f4, f5, tuning, sens, volume |
+| 50〜56 | s1, s2, s3, s4, s5, reverb, delay |
+| 80〜86 | key, range, filters, mouthpiece in/out, basic overtones in/out, リバーブの種類, ディレイの種類 |
+
+- **つまみ（20〜56）:** 初期値は、回した分だけ動くRelativeです。64が中心で、65なら右へ1、63なら左へ1動きます。0〜127の位置で動かすときは、設定の「外部つまみ」で「位置どおり（Absolute）」を選びます
+- **ボタン（80〜86）:** 64以上の値を受けるたびに、次の位置へ進みます。押したときだけ127を送る設定（Momentary）にしてください
+- **使わないとき:** 設定の「外部つまみ」を「使わない」にすると、これらのCCは音源へそのまま届きます
+- Launch Control 3の実機では、まだ動作を確認していません。うまく動かないときは[Issues](../../issues)で教えてください
 
 ## 説明書
 
@@ -102,11 +121,14 @@ version 0.2では、起動するたびに、聞かずに確認していました
 
 Software synthesizers for Mac: **ModelingSynth1** models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** models the **Lyricon II**. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
 
-**[Download ModelingSynth1 (Mac, version 0.2.1)](download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip?raw=true)**
+**[Download ModelingSynth1 (Mac, version 0.2.2)](download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip?raw=true)**
 
-**[Download ModelingSynth2 (Mac, version 0.2.1)](download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip?raw=true)**
+**[Download ModelingSynth2 (Mac, version 0.2.2)](download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip?raw=true)**
 
-Previous version 0.2: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)
+Previous versions:
+
+- 0.2.1: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip?raw=true)
+- 0.2: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
 
@@ -127,7 +149,22 @@ Previous version 0.2: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.
 2. Double-click the app. When the warning appears, click **Done** (not "Move to Trash").
 3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**, then confirm.
 
-**Making sound.** Click the on-screen keyboard to try it. Open the gear at the top right to choose your MIDI input and audio output. Breath is read from CC2 or CC11 automatically; without either, key velocity is used. `Panic` stops all sound.
+**Making sound.** Click the on-screen keyboard to try it. Open the gear at the top right to choose your MIDI input and audio output. Breath is read from CC2 or CC11 automatically; without either, key velocity is used. `Panic` stops all sound. The CPU meter next to it (from 0.2.2) shows the load of the sound engine: it turns red above 80%, and sound breaks up above 100%.
+
+**External MIDI knobs (ModelingSynth1).** From version 0.2.2 a MIDI controller such as Launch Control 3 can turn the on-screen knobs. Set it to send these CC numbers on **channel 16**:
+
+| CC | In order |
+|---|---|
+| 20–27 | glissando, timbre, reed overtones, wind threshold, filter attack, timbre attack, portamento, loudness |
+| 30–37 | w1, w.o. gain, w2, w3, w4, tone color threshold, tone color content, mixer |
+| 40–47 | f1, f2, f3, f4, f5, tuning, sens, volume |
+| 50–56 | s1, s2, s3, s4, s5, reverb, delay |
+| 80–86 | key, range, filters, mouthpiece in/out, basic overtones in/out, reverb type, delay type |
+
+- **Knobs (20–56)** use Relative mode by default: 64 is the center, 65 turns right by 1 and 63 turns left by 1. For controllers that send positions 0–127, choose Settings → External knobs → Absolute.
+- **Buttons (80–86)** step to the next position each time a value of 64 or more arrives. Set them to Momentary.
+- Choose Off in the same setting to pass these CCs to the sound engine instead.
+- This has not been tested on a real Launch Control 3 yet. Please report problems in [Issues](../../issues).
 
 **Please note**
 

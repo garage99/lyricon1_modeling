@@ -2,6 +2,25 @@
 
 アプリと、説明書 [ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
 
+## version 0.2.2
+
+### アプリ（ModelingSynth1）
+
+- 外部のMIDIつまみ（Launch Control 3など）で、画面のつまみを動かせるようにした。CCの番号は[公開ページ](README.md)に記載。設定に「外部つまみ」を追加（Launch Control 3の実機では未確認）
+
+### アプリ（ModelingSynth1とModelingSynth2）
+
+- `Panic` の横に、CPUの負荷のメーターを付けた。80%を超えると赤くなる
+
+**English**
+
+- ModelingSynth1: turn the on-screen knobs from an external MIDI controller such as Launch Control 3 (not yet tested on a real unit). The CC numbers are in the [README](README.md#english)
+- Both apps: new CPU load meter next to `Panic`. It turns red above 80%
+
+### ダウンロード
+
+- 前の版（version 0.2.1と0.2）も、公開ページに残しました（Versions 0.2.1 and 0.2 are still available）
+
 ## version 0.2.1
 
 ### アプリ（ModelingSynth1とModelingSynth2）
