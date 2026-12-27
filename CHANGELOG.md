@@ -16,6 +16,10 @@
 - On first launch the app says that checking connects to GitHub and asks whether to check at startup. It does not connect until you answer
 - The update check now sends only the app's name (GitHub also sees your IP address, as with any connection)
 
+### ダウンロード
+
+- 前の版（version 0.2）も、公開ページからダウンロードできるように残しました（Version 0.2 is still available on the download page）
+
 ### 説明書（51ページになりました）
 
 - 51ページ「更新の確認と通信」を追加（ほかのページは変わっていません）

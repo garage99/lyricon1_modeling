@@ -16,6 +16,10 @@
 
 押すとzipファイルのダウンロードが始まります。
 
+前の版も残してあります。
+
+- version 0.2: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)
+
 | 項目 | 内容 |
 |---|---|
 | 対応 | macOS 12以降 |
@@ -101,6 +105,8 @@ Software synthesizers for Mac: **ModelingSynth1** models the 1970s **Lyricon I**
 **[Download ModelingSynth1 (Mac, version 0.2.1)](download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip?raw=true)**
 
 **[Download ModelingSynth2 (Mac, version 0.2.1)](download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip?raw=true)**
+
+Previous version 0.2: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
 
