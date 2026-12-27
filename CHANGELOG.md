@@ -2,7 +2,7 @@
 
 アプリと、説明書 [ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
 
-## version 0.3
+## version 0.2.1
 
 ### アプリ（ModelingSynth1とModelingSynth2）
 

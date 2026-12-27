@@ -10,9 +10,9 @@
 
 ## ダウンロード
 
-**[「ModelingSynth1」をダウンロード（Mac用、version 0.3）](download/ModelingSynth1/ModelingSynth1-0.3-mac.zip?raw=true)**
+**[「ModelingSynth1」をダウンロード（Mac用、version 0.2.1）](download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip?raw=true)**
 
-**[「ModelingSynth2」をダウンロード（Mac用、version 0.3）](download/ModelingSynth2/ModelingSynth2-0.3-mac.zip?raw=true)**
+**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.1）](download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip?raw=true)**
 
 押すとzipファイルのダウンロードが始まります。
 
@@ -39,7 +39,7 @@
 - **接続先:** GitHubです。最新の版の番号と更新内容を読みます
 - **伝わるもの:** IPアドレスと、アプリの名前です。音色、設定、演奏の内容は送りません
 
-version 0.2では、起動するたびに、聞かずに確認していました。0.3から選べます。
+version 0.2では、起動するたびに、聞かずに確認していました。0.2.1から選べます。
 
 ## 「ModelingSynth2」の画面
 
@@ -98,9 +98,9 @@ version 0.2では、起動するたびに、聞かずに確認していました
 
 Software synthesizers for Mac: **ModelingSynth1** models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** models the **Lyricon II**. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
 
-**[Download ModelingSynth1 (Mac, version 0.3)](download/ModelingSynth1/ModelingSynth1-0.3-mac.zip?raw=true)**
+**[Download ModelingSynth1 (Mac, version 0.2.1)](download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip?raw=true)**
 
-**[Download ModelingSynth2 (Mac, version 0.3)](download/ModelingSynth2/ModelingSynth2-0.3-mac.zip?raw=true)**
+**[Download ModelingSynth2 (Mac, version 0.2.1)](download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip?raw=true)**
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
 
@@ -113,7 +113,7 @@ Software synthesizers for Mac: **ModelingSynth1** models the 1970s **Lyricon I**
 - On first launch it asks whether to check at startup. It does not connect until you answer.
 - Change this any time in the menu bar: **Updates → Check at Startup and Notify Me**. To check yourself, choose **Updates → Check for Updates…**
 - It connects to GitHub to read the latest version number and what changed. GitHub receives your IP address and the app's name. Your presets, settings and playing are never sent.
-- Version 0.2 checked at every startup without asking. From 0.3 you can choose.
+- Version 0.2 checked at every startup without asking. From 0.2.1 you can choose.
 
 **First launch.** The app is not notarized by Apple, so you need to allow it once:
 
