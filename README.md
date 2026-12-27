@@ -1,6 +1,6 @@
 # ModelingSynth1 / ModelingSynth2
 
-1970年代のウインドシンセ（Computone）を、回路図をもとに再現したMac用のソフトシンセ「**ModelingSynth1**」と、その後継機をもとにした「**ModelingSynth2**」です。ウインドコントローラーやMIDIキーボードで演奏できます。
+1970年代のウインドシンセ **Lyricon I**（Computone）を、回路図をもとにモデリングしたMac用のソフトシンセ「**ModelingSynth1**」と、**Lyricon II** をもとにモデリングした「**ModelingSynth2**」です。ウインドコントローラーやMIDIキーボードで演奏できます。
 
 [English](#english)
 
@@ -66,7 +66,7 @@
 ## 使う前に知っておいてほしいこと
 
 - **回路図からのモデリングです。** 実機とは比べていません。実機と違う音や、想定していない動きをすることがあります
-- **3オクターブを超える音域は、正解が分かりません。** 「ModelingSynth1」のもとになった実機は3オクターブの楽器です。アプリはMIDIで来た音をそのまま鳴らすので、実機では出せない高さまで出ますが、そこでの音は保証できません
+- **3オクターブを超える音域は、正解が分かりません。** 「ModelingSynth1」のもとになった実機のLyricon Iは3オクターブの楽器です。アプリはMIDIで来た音をそのまま鳴らすので、実機では出せない高さまで出ますが、そこでの音は保証できません
 - **発振することがあります。** `SUSTAIN` を4近くまで上げると、息を止めても音が鳴り続けることがあります。高い音ほど起きやすくなります。`SUSTAIN` を下げるか、`Panic` を押してください
 - **急に大きな音が出ることがあります。** 最初は `volume` を下げ、ヘッドフォンでは特に気をつけてください
 - **Bluetoothのヘッドフォンは音が遅れます。** 演奏には有線をおすすめします
@@ -85,7 +85,7 @@
 
 ## English
 
-Software synthesizers for Mac: **ModelingSynth1** models a 1970s wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** is based on its successor. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
+Software synthesizers for Mac: **ModelingSynth1** models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** models the **Lyricon II**. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
 
 **[Download ModelingSynth1 (Mac, version 0.2)](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true)**
 
