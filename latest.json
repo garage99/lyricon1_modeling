@@ -1,4 +1,32 @@
 {
-  "lyricon1": { "version": "0.1" },
-  "lyricon2": { "version": "0.1" }
+  "1": {
+    "version": "0.2",
+    "notes": {
+      "ja": [
+        "アプリの名前を「1」に変えました",
+        "アイコンを新しくしました",
+        "起動時に新しい版を確認する機能をつけました"
+      ],
+      "en": [
+        "The app is now called \"1\"",
+        "New app icon",
+        "The app now checks for a new version at startup"
+      ]
+    }
+  },
+  "2": {
+    "version": "0.2",
+    "notes": {
+      "ja": [
+        "アプリの名前を「2」に変えました",
+        "音色「Elliot」と「Scott」を追加しました",
+        "起動時に新しい版を確認する機能をつけました"
+      ],
+      "en": [
+        "The app is now called \"2\"",
+        "New presets: Elliot and Scott",
+        "The app now checks for a new version at startup"
+      ]
+    }
+  }
 }
