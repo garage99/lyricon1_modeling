@@ -1,38 +1,38 @@
 # 更新履歴
 
-アプリと、説明書 [1_SoundMaking.pdf](1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
+アプリと、説明書 [ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
 
 ## 2026-12-27
 
 ### アプリ（version 0.2）
 
-- 「1」
-  - アプリの名前を「1」に変えました
+- 「ModelingSynth1」
+  - アプリの名前を「ModelingSynth1」に変えました
   - アイコンを新しくしました
   - 起動時に新しい版を確認する機能をつけました
-- 「2」
-  - アプリの名前を「2」に変えました
+- 「ModelingSynth2」
+  - アプリの名前を「ModelingSynth2」に変えました
   - 音色「Elliot」と「Scott」を追加しました
   - 起動時に新しい版を確認する機能をつけました
-- 名前を変えた理由: 以前の名前を使ってよいか、権利関係を確認しているため。「1」「2」は確認が終わるまでの仮の名前です
+- 名前を変えた理由: 以前の名前を使ってよいか、権利関係を確認しているため。「ModelingSynth1」「ModelingSynth2」は確認が終わるまでの仮の名前です
 
 **English (version 0.2)**
 
-- "1": renamed to "1", new app icon, checks for a new version at startup
-- "2": renamed to "2", new presets Elliot and Scott, checks for a new version at startup
-- Why the names changed: we are checking whether we have the right to use the previous name. "1" and "2" are temporary names until then
+- ModelingSynth1: new name, new app icon, checks for a new version at startup
+- ModelingSynth2: new name, new presets Elliot and Scott, checks for a new version at startup
+- Why the names changed: we are checking whether we have the right to use the previous name. ModelingSynth1 and ModelingSynth2 are temporary names until then
 
 ### 説明書
 
-- 表紙、画面の図、本文、参考資料の表記を、新しい名前「1」に合わせて変更（説明の内容とページの並びは同じ）
-- ファイル名を `1_SoundMaking.pdf` に変更
+- 表紙、画面の図、本文、参考資料の表記を、新しい名前「ModelingSynth1」に合わせて変更（説明の内容とページの並びは同じ）
+- ファイル名を `ModelingSynth1_SoundMaking.pdf` に変更
 
 ## 2026-12-26
 
 ### アプリ
 
-- 「1」version 0.1 を公開（Mac用）
-- 「2」version 0.1 を公開（Mac用）
+- 「ModelingSynth1」version 0.1 を公開（Mac用）
+- 「ModelingSynth2」version 0.1 を公開（Mac用）
 
 ### 説明書（50ページになりました）
 

@@ -3,12 +3,12 @@
     "version": "0.2",
     "notes": {
       "ja": [
-        "アプリの名前を「1」に変えました",
+        "アプリの名前を「ModelingSynth1」に変えました",
         "アイコンを新しくしました",
         "起動時に新しい版を確認する機能をつけました"
       ],
       "en": [
-        "The app is now called \"1\"",
+        "The app is now called \"ModelingSynth1\"",
         "New app icon",
         "The app now checks for a new version at startup"
       ]
@@ -18,12 +18,12 @@
     "version": "0.2",
     "notes": {
       "ja": [
-        "アプリの名前を「2」に変えました",
+        "アプリの名前を「ModelingSynth2」に変えました",
         "音色「Elliot」と「Scott」を追加しました",
         "起動時に新しい版を確認する機能をつけました"
       ],
       "en": [
-        "The app is now called \"2\"",
+        "The app is now called \"ModelingSynth2\"",
         "New presets: Elliot and Scott",
         "The app now checks for a new version at startup"
       ]
