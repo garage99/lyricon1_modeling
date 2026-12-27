@@ -2,6 +2,24 @@
 
 アプリと、説明書 [ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
 
+## version 0.3
+
+### アプリ（ModelingSynth1とModelingSynth2）
+
+- 上のメニューに「アップデート」を追加。「最新版を確認…」と「起動時に確認して知らせる」（オン・オフ）
+- 最初の起動で、更新の確認のためにGitHubに接続することを伝え、起動時に確認するかを聞くようにした。答えるまで接続しない
+- 更新の確認で送る内容を、アプリの名前だけに減らした（IPアドレスは通信の仕組み上、GitHubに伝わる）
+
+**English**
+
+- New "Updates" menu: "Check for Updates…" and "Check at Startup and Notify Me" (on/off)
+- On first launch the app says that checking connects to GitHub and asks whether to check at startup. It does not connect until you answer
+- The update check now sends only the app's name (GitHub also sees your IP address, as with any connection)
+
+### 説明書（51ページになりました）
+
+- 51ページ「更新の確認と通信」を追加（ほかのページは変わっていません）
+
 ## 2026-12-27
 
 ### アプリ（version 0.2）

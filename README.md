@@ -10,9 +10,9 @@
 
 ## ダウンロード
 
-**[「ModelingSynth1」をダウンロード（Mac用、version 0.2）](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true)**
+**[「ModelingSynth1」をダウンロード（Mac用、version 0.3）](download/ModelingSynth1/ModelingSynth1-0.3-mac.zip?raw=true)**
 
-**[「ModelingSynth2」をダウンロード（Mac用、version 0.2）](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)**
+**[「ModelingSynth2」をダウンロード（Mac用、version 0.3）](download/ModelingSynth2/ModelingSynth2-0.3-mac.zip?raw=true)**
 
 押すとzipファイルのダウンロードが始まります。
 
@@ -28,7 +28,18 @@
 - 新しい「ModelingSynth1」「ModelingSynth2」を「アプリケーション」フォルダに入れてください。名前が違うので、**0.1のアプリは残ります**。終了してからゴミ箱に入れてください
 - 保存した音色と設定は、そのまま引き継がれます
 - ほかのアプリからMIDIで鳴らしているときは、つなぎ先を `ModelingSynth1` / `ModelingSynth2` に選び直してください
-- 0.2からは、起動時に新しい版があるかを確認し、あれば更新内容とこのページへのボタンを表示します。ネットにつながっていないときは何も出ません
+
+## 更新の確認と通信
+
+アプリがインターネットに接続するのは、新しい版があるかを確かめるときだけです。
+
+- **最初の起動:** 起動時に確認するかを聞きます。答えるまで接続しません
+- **あとから変える:** 上のメニューの「アップデート」→「起動時に確認して知らせる」で、オンとオフを切り替えます
+- **自分で確認する:** 「アップデート」→「最新版を確認…」を押します
+- **接続先:** GitHubです。最新の版の番号と更新内容を読みます
+- **伝わるもの:** IPアドレスと、アプリの名前です。音色、設定、演奏の内容は送りません
+
+version 0.2では、起動するたびに、聞かずに確認していました。0.3から選べます。
 
 ## 「ModelingSynth2」の画面
 
@@ -59,7 +70,7 @@
 
 ## 説明書
 
-**[ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf)**（「ModelingSynth1」の説明書、50ページ）
+**[ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf)**（「ModelingSynth1」の説明書、51ページ）
 
 ツマミの説明（ブロックごと）、フィルターとWOTの仕組み、矩形波・正弦波・三角波・ノコギリ波の作り方を載せています。修正の記録は[更新履歴](CHANGELOG.md)にあります。
 
@@ -87,15 +98,22 @@
 
 Software synthesizers for Mac: **ModelingSynth1** models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** models the **Lyricon II**. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
 
-**[Download ModelingSynth1 (Mac, version 0.2)](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true)**
+**[Download ModelingSynth1 (Mac, version 0.3)](download/ModelingSynth1/ModelingSynth1-0.3-mac.zip?raw=true)**
 
-**[Download ModelingSynth2 (Mac, version 0.2)](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)**
+**[Download ModelingSynth2 (Mac, version 0.3)](download/ModelingSynth2/ModelingSynth2-0.3-mac.zip?raw=true)**
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
 
 **About the names.** In version 0.2 the apps were renamed to ModelingSynth1 and ModelingSynth2. These are temporary names while we check whether we have the right to use the previous name, so they may change again.
 
-**Updating from version 0.1.** The 0.1 app stays on your Mac under its old name, so quit it and move it to the Trash. Your saved presets and settings carry over. If another app sends MIDI to it, choose `ModelingSynth1` or `ModelingSynth2` as the destination again. From 0.2 on, the app checks for a new version at startup and shows what changed, with a button to this page.
+**Updating from version 0.1.** The 0.1 app stays on your Mac under its old name, so quit it and move it to the Trash. Your saved presets and settings carry over. If another app sends MIDI to it, choose `ModelingSynth1` or `ModelingSynth2` as the destination again.
+
+**Update check and network use.** The app goes online only to check for a new version.
+
+- On first launch it asks whether to check at startup. It does not connect until you answer.
+- Change this any time in the menu bar: **Updates → Check at Startup and Notify Me**. To check yourself, choose **Updates → Check for Updates…**
+- It connects to GitHub to read the latest version number and what changed. GitHub receives your IP address and the app's name. Your presets, settings and playing are never sent.
+- Version 0.2 checked at every startup without asking. From 0.3 you can choose.
 
 **First launch.** The app is not notarized by Apple, so you need to allow it once:
 
