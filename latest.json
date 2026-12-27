@@ -1,31 +1,27 @@
 {
   "1": {
-    "version": "0.2",
+    "version": "0.2.1",
     "notes": {
       "ja": [
-        "アプリの名前を「ModelingSynth1」に変えました",
-        "アイコンを新しくしました",
-        "起動時に新しい版を確認する機能をつけました"
+        "上のメニューに「アップデート」を追加しました。好きなときに最新版を確認できます",
+        "起動時の確認とお知らせを、オフにできるようにしました"
       ],
       "en": [
-        "The app is now called \"ModelingSynth1\"",
-        "New app icon",
-        "The app now checks for a new version at startup"
+        "New \"Updates\" menu: check for the latest version whenever you like",
+        "You can now turn off the check at startup"
       ]
     }
   },
   "2": {
-    "version": "0.2",
+    "version": "0.2.1",
     "notes": {
       "ja": [
-        "アプリの名前を「ModelingSynth2」に変えました",
-        "音色「Elliot」と「Scott」を追加しました",
-        "起動時に新しい版を確認する機能をつけました"
+        "上のメニューに「アップデート」を追加しました。好きなときに最新版を確認できます",
+        "起動時の確認とお知らせを、オフにできるようにしました"
       ],
       "en": [
-        "The app is now called \"ModelingSynth2\"",
-        "New presets: Elliot and Scott",
-        "The app now checks for a new version at startup"
+        "New \"Updates\" menu: check for the latest version whenever you like",
+        "You can now turn off the check at startup"
       ]
     }
   }
