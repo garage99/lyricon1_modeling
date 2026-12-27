@@ -1,16 +1,20 @@
-# Lyricon I Modeling Synthesizer
+# ModelingSynth1 / ModelingSynth2
 
-1970年代のウインドシンセ **Lyricon I**（Computone）を、回路図をもとに再現したMac用のソフトシンセです。ウインドコントローラーやMIDIキーボードで演奏できます。
+1970年代のウインドシンセ（Computone）を、回路図をもとに再現したMac用のソフトシンセ「**ModelingSynth1**」と、その後継機をもとにした「**ModelingSynth2**」です。ウインドコントローラーやMIDIキーボードで演奏できます。
 
 [English](#english)
 
-![アプリの画面](images/screenshot.png)
+アプリの名前は、version 0.2で「ModelingSynth1」と「ModelingSynth2」に変わりました。以前の名前は、使ってよいかどうか権利関係を確認しているところです。確認が終わるまでの仮の名前なので、また変わることがあります。
+
+![ModelingSynth1 の画面](images/screenshot.png)
 
 ## ダウンロード
 
-**[最新版をダウンロード（Mac用、version 0.1）](download/Lyricon1/Lyricon1-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
+**[「ModelingSynth1」をダウンロード（Mac用、version 0.2）](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true)**
 
-押すと `Lyricon1-Modeling-Synthesizer-0.1-mac.zip` のダウンロードが始まります。
+**[「ModelingSynth2」をダウンロード（Mac用、version 0.2）](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)**
+
+押すとzipファイルのダウンロードが始まります。
 
 | 項目 | 内容 |
 |---|---|
@@ -19,13 +23,18 @@
 | Intel Mac | 動くように作っていますが、**実機では検証していません** |
 | Windows | 対応していません。公開の予定もありません |
 
-## Lyricon II もできました
+## version 0.1 から新しくするとき
 
-![Lyricon II の画面](images/screenshot-lyricon2.png)
+- 新しい「ModelingSynth1」「ModelingSynth2」を「アプリケーション」フォルダに入れてください。名前が違うので、**0.1のアプリは残ります**。終了してからゴミ箱に入れてください
+- 保存した音色と設定は、そのまま引き継がれます
+- ほかのアプリからMIDIで鳴らしているときは、つなぎ先を `ModelingSynth1` / `ModelingSynth2` に選び直してください
+- 0.2からは、起動時に新しい版があるかを確認し、あれば更新内容とこのページへのボタンを表示します。ネットにつながっていないときは何も出ません
 
-**[Lyricon II Modeling Synthesizer をダウンロード（Mac用、version 0.1）](download/Lyricon2/Lyricon2-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
+## 「ModelingSynth2」の画面
 
-対応するMac、起動のしかた、利用の条件は、下のLyricon I版と同じです。
+![ModelingSynth2 の画面](images/screenshot-ModelingSynth2.png)
+
+対応するMac、起動のしかた、利用の条件は、「ModelingSynth1」と同じです。
 
 ## 起動のしかた
 
@@ -50,14 +59,14 @@
 
 ## 説明書
 
-**[Lyricon1_SoundMaking.pdf](Lyricon1_SoundMaking.pdf)**（50ページ）
+**[ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf)**（「ModelingSynth1」の説明書、50ページ）
 
 ツマミの説明（ブロックごと）、フィルターとWOTの仕組み、矩形波・正弦波・三角波・ノコギリ波の作り方を載せています。修正の記録は[更新履歴](CHANGELOG.md)にあります。
 
 ## 使う前に知っておいてほしいこと
 
 - **回路図からのモデリングです。** 実機とは比べていません。実機と違う音や、想定していない動きをすることがあります
-- **3オクターブを超える音域は、正解が分かりません。** 実機のLyricon Iは3オクターブの楽器です。アプリはMIDIで来た音をそのまま鳴らすので、実機では出せない高さまで出ますが、そこでの音は保証できません
+- **3オクターブを超える音域は、正解が分かりません。** 「ModelingSynth1」のもとになった実機は3オクターブの楽器です。アプリはMIDIで来た音をそのまま鳴らすので、実機では出せない高さまで出ますが、そこでの音は保証できません
 - **発振することがあります。** `SUSTAIN` を4近くまで上げると、息を止めても音が鳴り続けることがあります。高い音ほど起きやすくなります。`SUSTAIN` を下げるか、`Panic` を押してください
 - **急に大きな音が出ることがあります。** 最初は `volume` を下げ、ヘッドフォンでは特に気をつけてください
 - **Bluetoothのヘッドフォンは音が遅れます。** 演奏には有線をおすすめします
@@ -76,13 +85,17 @@
 
 ## English
 
-A software synthesizer for Mac that models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram. Play it with a wind controller or a MIDI keyboard. The app is shown in English unless your Mac is set to Japanese.
+Software synthesizers for Mac: **ModelingSynth1** models a 1970s wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** is based on its successor. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
 
-**[Download the latest version (Mac, version 0.1)](download/Lyricon1/Lyricon1-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
+**[Download ModelingSynth1 (Mac, version 0.2)](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true)**
+
+**[Download ModelingSynth2 (Mac, version 0.2)](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)**
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
 
-**Lyricon II is ready too: [download Lyricon II Modeling Synthesizer (Mac, version 0.1)](download/Lyricon2/Lyricon2-Modeling-Synthesizer-0.1-mac.zip?raw=true).** Requirements, first launch and terms are the same.
+**About the names.** In version 0.2 the apps were renamed to ModelingSynth1 and ModelingSynth2. These are temporary names while we check whether we have the right to use the previous name, so they may change again.
+
+**Updating from version 0.1.** The 0.1 app stays on your Mac under its old name, so quit it and move it to the Trash. Your saved presets and settings carry over. If another app sends MIDI to it, choose `ModelingSynth1` or `ModelingSynth2` as the destination again. From 0.2 on, the app checks for a new version at startup and shows what changed, with a button to this page.
 
 **First launch.** The app is not notarized by Apple, so you need to allow it once:
 
@@ -100,4 +113,4 @@ A software synthesizer for Mac that models the 1970s **Lyricon I** wind synthesi
 - Loud sounds can occur suddenly. Start with a low volume, especially with headphones.
 - Bluetooth headphones add a noticeable delay. Use a wired connection for playing.
 
-Free to use, and there are no restrictions on redistribution. Provided as is, with no warranty. The source code is not public. This is an independent project, not affiliated with Computone. The [manual](Lyricon1_SoundMaking.pdf) is in Japanese.
+Free to use, and there are no restrictions on redistribution. Provided as is, with no warranty. The source code is not public. This is an independent project, not affiliated with Computone. The [manual](ModelingSynth1_SoundMaking.pdf) is in Japanese.
