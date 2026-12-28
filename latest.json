@@ -22,5 +22,16 @@
         "New CPU load meter next to Panic"
       ]
     }
+  },
+  "1-win": {
+    "version": "0.2.2",
+    "notes": {
+      "ja": [
+        "Windows版の最初の試作です"
+      ],
+      "en": [
+        "First trial version for Windows"
+      ]
+    }
   }
 }
