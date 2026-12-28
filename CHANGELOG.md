@@ -4,6 +4,14 @@
 
 ## 2026-12-28
 
+### Windows版（ModelingSynth1、試作）
+
+- ModelingSynth1のWindows版を、試作として公開。音の計算と画面はMac版の0.2.2と同じ。起動と画面はGitHubのWindowsマシンで、音の出口は互換ソフト（Wine）でだけ確認。ふつうのWindowsパソコンでの音とMIDIは未確認。くわしくは[公開ページ](README.md#windows版試作)
+
+**English**
+
+- First trial version of ModelingSynth1 for Windows, with the same sound engine and screen as the Mac version 0.2.2. Startup and the screen were checked on a GitHub Windows machine and sound output only in Wine. Sound and MIDI have not been tested on an ordinary Windows PC. See the [README](README.md#windows-trial)
+
 ### 公開ページ
 
 - ダウンロードのリンクを押すと「Error loading page」と出ることがあったため、zipを直接開くリンクに変えました（Download links now go straight to the zip files, because they sometimes showed "Error loading page"）

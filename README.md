@@ -14,9 +14,11 @@
 
 **[「ModelingSynth2」をダウンロード（Mac用、version 0.2.2）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip)**
 
-押すとzipファイルのダウンロードが始まります。大きさは約300KBです。
+**[「ModelingSynth1」のWindows版（試作、version 0.2.2）をダウンロード](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)**
 
-**うまくダウンロードできないとき**（zipが1KBもない、エラーが出るなど）は、[全部入りのzip（約5MB）](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main)を試してください。`download` フォルダの中に、2つのアプリのzipが入っています。
+押すとzipファイルのダウンロードが始まります。大きさは約300〜400KBです。Windows版は試作で、[下の説明](#windows版試作)を先に読んでください。
+
+**うまくダウンロードできないとき**（zipが1KBもない、エラーが出るなど）は、[全部入りのzip（約5MB）](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main)を試してください。`download` フォルダの中に、アプリのzipが入っています。
 
 前の版も残してあります。
 
@@ -28,7 +30,34 @@
 | 対応 | macOS 12以降 |
 | 動作を確認したMac | Appleシリコン（M4 Pro）のみ |
 | Intel Mac | 動くように作っていますが、**実機では検証していません** |
-| Windows | 対応していません。公開の予定もありません |
+| Windows | ModelingSynth1だけ、試作があります（Windows 10以降の64ビット版）。**実際のパソコンでの音とMIDIは確認していません**。ModelingSynth2はありません |
+
+## Windows版（試作）
+
+「ModelingSynth1」だけの試作です。音の計算と画面は、Mac版の0.2.2と同じものを使っています。
+
+**どこまで確かめたか**
+
+- 起動と画面の表示は、GitHubのWindowsマシン（Windows Server 2025）で確認しました
+- 音の計算は、Mac版と同じプログラムを使い、Windowsでの結果がLinuxで動かした結果と一致しました
+- 音の出口は、Windowsのアプリを動かす互換ソフト（Wine）でだけ確認しました
+- **ふつうのWindowsパソコンで音が出るか、MIDI機器がつながるかは、確認していません**
+
+**起動のしかた**
+
+1. zipを右クリックして「すべて展開」を選ぶ（zipの中から直接開くと動きません）
+2. 出てきたフォルダの中の `ModelingSynth1.exe` をダブルクリックする
+3. 「WindowsによってPCが保護されました」と出たら、「詳細情報」→「実行」を押す。署名のないアプリなので出る警告です
+
+**Mac版と違うところ**
+
+- ほかのアプリからMIDIを受けるための仮想ポート `ModelingSynth1` はありません
+- MIDI機器をほかのアプリが使っていると、つながらないことがあります。そのアプリを終了してから、開き直してください
+- 画面が出ないときは、Microsoftの [WebView2 ランタイム](https://developer.microsoft.com/microsoft-edge/webview2/consumer/)（無料）が必要です。Windows 11には最初から入っています
+- 設定は、右上の歯車か `Ctrl+,` で開きます
+- 音色と設定は `%APPDATA%\ModelingSynth1` に保存します
+
+動いたか動かなかったかを、[Issues](../../issues)で教えてもらえると助かります。Windowsの版と、つないだMIDI機器の名前もお願いします。
 
 ## version 0.1 から新しくするとき
 
@@ -117,26 +146,57 @@ version 0.2.2から、Launch Control 3などのMIDIコントローラーで、�
 - アプリのソースコードは公開していません
 - 個人が作ったもので、Computone社とは関係ありません
 
-不具合や実機との違いに気づいたら、[Issues](../../issues)で教えてください。Macの機種、macOSの版、つないだMIDI機器、音色の名前があると助かります。
+不具合や実機との違いに気づいたら、[Issues](../../issues)で教えてください。MacやWindowsの機種と版、つないだMIDI機器、音色の名前があると助かります。
 
 ---
 
 ## English
 
-Software synthesizers for Mac: **ModelingSynth1** models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** models the **Lyricon II**. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
+Software synthesizers for Mac (with a trial Windows version of ModelingSynth1): **ModelingSynth1** models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** models the **Lyricon II**. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
 
 **[Download ModelingSynth1 (Mac, version 0.2.2)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip)**
 
 **[Download ModelingSynth2 (Mac, version 0.2.2)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip)**
 
-Each zip file is about 300 KB. If a download fails or the file is less than 1 KB, try [everything in one zip (about 5 MB)](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main). Both apps are in its `download` folder.
+**[Download ModelingSynth1 for Windows (trial, version 0.2.2)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)**: please read [the notes below](#windows-trial) first.
+
+Each zip file is about 300–400 KB. If a download fails or the file is less than 1 KB, try [everything in one zip (about 5 MB)](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main). The apps are in its `download` folder.
 
 Previous versions:
 
 - 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
 - 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
 
-- **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
+- **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. A trial Windows version of ModelingSynth1 is available (Windows 10 or later, 64-bit). There is no Windows version of ModelingSynth2.
+
+### Windows (trial)
+
+This is a trial build of ModelingSynth1 only. It uses the same sound engine and screen as the Mac version 0.2.2.
+
+**What has been checked**
+
+- Startup and the screen were checked on a GitHub Windows machine (Windows Server 2025).
+- The sound engine is the same code as the Mac version. Its results on Windows matched the same code run on Linux.
+- Sound output was checked only in Wine, a compatibility layer that runs Windows apps.
+- **Sound and MIDI have not been tested on an ordinary Windows PC.**
+
+**How to start**
+
+1. Right-click the zip and choose **Extract All** (the app does not run from inside the zip).
+2. Open the extracted folder and double-click `ModelingSynth1.exe`.
+3. If "Windows protected your PC" appears, click **More info**, then **Run anyway**. It appears because the app is not signed.
+
+**Differences from the Mac version**
+
+- There is no virtual MIDI port for receiving MIDI from other apps.
+- A MIDI device may not connect while another app is using it. Close that app and open ModelingSynth1 again.
+- If the window does not appear, install Microsoft's free [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/consumer/). Windows 11 already includes it.
+- Open the settings with the gear at the top right or `Ctrl+,`.
+- Presets and settings are saved in `%APPDATA%\ModelingSynth1`.
+
+Please tell us in [Issues](../../issues) whether it worked, with your Windows version and MIDI device.
+
+### About both apps
 
 **About the names.** In version 0.2 the apps were renamed to ModelingSynth1 and ModelingSynth2. These are temporary names while we check whether we have the right to use the previous name, so they may change again.
 
