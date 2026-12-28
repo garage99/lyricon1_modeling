@@ -21,6 +21,11 @@
 - Mac版の0.2.4と同じ中身（音色、プリセットの矢印、プログラムチェンジ、更新の確認）
 - 公開ページに、簡易テストをしたパソコンと結果の注意書きを追加
 
+### Windows版（ModelingSynth2、試作）
+
+- ModelingSynth2のWindows版を、試作として初めて公開。中身はMac版の0.2.4（ビルド14）と同じで、音の切れ目の直しも入っている
+- 公開前の試し版を、ノートパソコン（ThinkPad P14s）1台で簡易テストし、音の切れ目のほかに問題はなかった。直したあとの版は、起動と画面をGitHubのWindowsマシンで確認
+
 ### 公開ページ
 
 - 「前の版」に載せるのを、1つ前の版だけにした。それより古い版は、これまでどおり `download` フォルダにある
@@ -31,6 +36,7 @@
 - ModelingSynth2 (Mac) was replaced on 2026-12-28 (build 14, still version 0.2.4): slurred notes no longer sound retriggered at every note change. If you have the earlier 0.2.4, the app will not notify you, so please download it again
 - The update check now compares the third number of the version like a decimal (0.2.3 < 0.2.35 < 0.2.4)
 - Added a note about the brief Windows test to the README
+- First trial version of ModelingSynth2 for Windows, with the same contents as the Mac version 0.2.4 (build 14)
 - The download page now lists only the previous version of each app. Older versions are still in the `download` folder
 
 ## version 0.2.3
