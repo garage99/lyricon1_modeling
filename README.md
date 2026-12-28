@@ -10,9 +10,9 @@
 
 ## ダウンロード
 
-**[「ModelingSynth1」をダウンロード（Mac用、version 0.2.3）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip)**
+**[「ModelingSynth1」をダウンロード（Mac用、version 0.2.4）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-mac.zip)**
 
-**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.3）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip)**
+**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.4）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)**
 
 **[「ModelingSynth1」のWindows版（試作、version 0.2.3）をダウンロード](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)**
 
@@ -22,6 +22,7 @@
 
 前の版も残してあります。
 
+- version 0.2.3: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip)
 - version 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip) / [ModelingSynth1のWindows版](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
 - version 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
 - version 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
@@ -35,7 +36,7 @@
 
 ## Windows版（試作）
 
-「ModelingSynth1」だけの試作です。音の計算と画面は、Mac版の0.2.3と同じものを使っています。
+「ModelingSynth1」だけの試作です。音の計算と画面は、Mac版の0.2.3と同じものを使っています。Mac版の0.2.4で加わった、プリセットの矢印とプログラムチェンジはまだありません。
 
 **どこまで確かめたか**
 
@@ -112,6 +113,26 @@ version 0.2では、起動するたびに、聞かずに確認していました
 - **音が止まらないとき:** `Panic` を押します
 - **CPUのメーター:** `Panic` の横に、音の計算の負荷が出ます（version 0.2.2から）。80%を超えると赤くなり、100%を超えると音が途切れます
 
+## プリセットを切り替える（Mac版、version 0.2.4から）
+
+- **矢印:** プリセット名の横の上下の矢印で、前後のプリセットに移ります。端まで行くと、反対の端に移ります
+- **MIDIで切り替える:** 設定の「MIDI設定」にある「プログラムチェンジを受ける」を「オン」にします。最初は「オフ」です
+  - **プログラムチェンジ:** 番号でプリセットを選びます
+  - **CC96とCC97:** CC96で次へ、CC97で前へ移ります。1以上の値を受けるたびに1つ動きます
+- 「MIDI ch」でチャンネルを選んでいるときは、そのチャンネルだけを受けます
+
+番号は、プリセットの一覧の上からの順番です。一覧にない番号を受けても、何も変わりません。
+
+| アプリ | 番号（1から数える場合） | 番号（0から数える場合） | プリセット |
+|---|---|---|---|
+| ModelingSynth1 | 1〜11 | 0〜10 | Manual Preset |
+| | 12から | 11から | User Preset（保存した順） |
+| ModelingSynth2 | 1〜8 | 0〜7 | Manual Preset |
+| | 9〜19 | 8〜18 | Factory Preset |
+| | 20から | 19から | User Preset（保存した順） |
+
+番号を1から数えるか0から数えるかは、コントローラーによって違います。User Presetを消すと、その後ろの番号が1つずつ前にずれます。
+
 ## 外部のMIDIつまみで動かす（ModelingSynth1）
 
 version 0.2.2から、Launch Control 3などのMIDIコントローラーで、画面のつまみを動かせます。コントローラー側を、**チャンネル16**の次のCC番号に設定してください。
@@ -162,9 +183,9 @@ version 0.2.2から、Launch Control 3などのMIDIコントローラーで、�
 
 Software synthesizers for Mac (with a trial Windows version of ModelingSynth1): **ModelingSynth1** models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** models the **Lyricon II**. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
 
-**[Download ModelingSynth1 (Mac, version 0.2.3)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip)**
+**[Download ModelingSynth1 (Mac, version 0.2.4)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-mac.zip)**
 
-**[Download ModelingSynth2 (Mac, version 0.2.3)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip)**
+**[Download ModelingSynth2 (Mac, version 0.2.4)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)**
 
 **[Download ModelingSynth1 for Windows (trial, version 0.2.3)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)**: please read [the notes below](#windows-trial) first.
 
@@ -172,6 +193,7 @@ Each zip file is about 300–400 KB. If a download fails or the file is less tha
 
 Previous versions:
 
+- 0.2.3: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip)
 - 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip) / [ModelingSynth1 for Windows](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
 - 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
 - 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
@@ -180,7 +202,7 @@ Previous versions:
 
 ### Windows (trial)
 
-This is a trial build of ModelingSynth1 only. It uses the same sound engine and screen as the Mac version 0.2.3.
+This is a trial build of ModelingSynth1 only. It uses the same sound engine and screen as the Mac version 0.2.3. The preset arrows and Program Change added in Mac version 0.2.4 are not in it yet.
 
 **What has been checked**
 
@@ -232,6 +254,24 @@ Please tell us in [Issues](../../issues) whether it worked, with your Windows ve
 **Making sound.** Click the on-screen keyboard to try it. Open the gear at the top right to choose your MIDI input and audio output. Breath is read from CC2 or CC11 automatically; without either, key velocity is used. Choose pitch bend or a CC for the lip under Settings → Lip. `Panic` stops all sound. The CPU meter next to it (from 0.2.2) shows the load of the sound engine: it turns red above 80%, and sound breaks up above 100%.
 
 **Model (ModelingSynth1, from 0.2.3).** Choose it under Settings → Sound Engine. “Circuit modeling” (default) sounds the same as before. “Matched to hardware” brings the tone color waveform and the loudness distortion closer to recordings and descriptions of the original instrument.
+
+**Switching presets (Mac, from 0.2.4).** The up and down arrows next to the preset name move to the previous or next preset, wrapping around at the ends. To switch over MIDI, set Settings → MIDI Settings → Receive Program Change to On (it is Off by default):
+
+- **Program Change** selects a preset by number. Numbers that are not in the list do nothing.
+- **CC96** moves to the next preset and **CC97** to the previous one, each time a value of 1 or more arrives.
+- If you chose a channel under MIDI ch, only that channel is received.
+
+Numbers follow the order of the preset list. Some controllers count from 1 and others from 0:
+
+| App | Counting from 1 | Counting from 0 | Presets |
+|---|---|---|---|
+| ModelingSynth1 | 1–11 | 0–10 | Manual Presets |
+| | 12 and up | 11 and up | User Presets, in the order saved |
+| ModelingSynth2 | 1–8 | 0–7 | Manual Presets |
+| | 9–19 | 8–18 | Factory Presets |
+| | 20 and up | 19 and up | User Presets, in the order saved |
+
+Deleting a User Preset moves the ones after it up by one.
 
 **External MIDI knobs (ModelingSynth1).** From version 0.2.2 a MIDI controller such as Launch Control 3 can turn the on-screen knobs. Set it to send these CC numbers on **channel 16**:
 

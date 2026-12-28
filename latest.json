@@ -1,27 +1,31 @@
 {
   "1": {
-    "version": "0.2.3",
+    "version": "0.2.4",
     "notes": {
       "ja": [
-        "設定の「音の作り方」で「実機調整」を選べるようになりました。tone colorの波形と、loudnessを上げたときの歪み方が、実機の録音と記述に近づきます。最初は今までと同じ「回路モデリング」です",
-        "設定を整理しました。息は「Breath」、リップは「Lip」「Lip CC」です。Lip CCの最初の番号は3になりました（選んである番号は変わりません）。「外部つまみ」は一番下の「その他」に移しました。「オクターブ」はなくしたので、コントローラー側で変えてください"
+        "音色を追加",
+        "プリセット名の横の矢印で、前後のプリセットに移れるようになりました",
+        "設定の「MIDI設定」に「プログラムチェンジを受ける」を追加しました。MIDIでプリセットを切り替えられます。最初はオフです"
       ],
       "en": [
-        "New “Model” menu in Settings. “Matched to hardware” brings the tone color waveform and the loudness distortion closer to recordings and descriptions of the original instrument. The default is still “Circuit modeling”, the same sound as before",
-        "Settings are tidied up. The default “Lip CC” is now 3 (a CC you already chose stays the same). “External knobs” moved to “Other” at the bottom. “Octave” is gone; change the octave on your controller"
+        "New preset added",
+        "Step through presets with the arrows next to the preset name",
+        "New “Receive Program Change” in MIDI Settings: switch presets over MIDI. Off by default"
       ]
     }
   },
   "2": {
-    "version": "0.2.3",
+    "version": "0.2.4",
     "notes": {
       "ja": [
-        "設定を整理しました。息は「Breath」、リップは「Lip」「Lip CC」です。「VCOの揺れ」は一番下の「その他」に移しました。各まとまりは、名前を押すと開け閉めできます",
-        "「オクターブ」と「音の切れ目」をなくしました。オクターブはコントローラー側で変えてください。音の切れ目は「あり（実機どおり）」で固定です"
+        "音色を追加",
+        "プリセット名の横の矢印で、前後のプリセットに移れるようになりました",
+        "設定の「MIDI設定」に「プログラムチェンジを受ける」を追加しました。MIDIでプリセットを切り替えられます。最初はオフです"
       ],
       "en": [
-        "Settings are tidied up. “VCO drift” moved to “Other” at the bottom, and each section can be folded by clicking its name",
-        "“Octave” and “Key blanking” are gone. Change the octave on your controller. Key blanking is always on, as on the original instrument"
+        "New preset added",
+        "Step through presets with the arrows next to the preset name",
+        "New “Receive Program Change” in MIDI Settings: switch presets over MIDI. Off by default"
       ]
     }
   },
