@@ -68,7 +68,7 @@
 - 画面が出ないときは、Microsoftの [WebView2 ランタイム](https://developer.microsoft.com/microsoft-edge/webview2/consumer/)（無料）が必要です。Windows 11には最初から入っています
 - 設定は、右上の歯車か `Ctrl+,` で開きます
 - 音の遅れとCPUの負荷は、パソコンによって変わります。遅れの目安は、設定の `Audio Output` の下に出ます
-- 音色と設定は `%APPDATA%\ModelingSynth1` と `%APPDATA%\ModelingSynth2` に保存します
+- 設定は `%APPDATA%\ModelingSynth1` と `%APPDATA%\ModelingSynth2` に保存します
 
 動いたか動かなかったかを、[Issues](../../issues)で教えてもらえると助かります。Windowsの版と、つないだMIDI機器の名前もお願いします。
 
@@ -132,12 +132,12 @@ version 0.2では、起動するたびに、聞かずに確認していました
 | アプリ | 番号（1から数える場合） | 番号（0から数える場合） | プリセット |
 |---|---|---|---|
 | ModelingSynth1 | 1〜11 | 0〜10 | Manual Preset |
-| | 12から | 11から | User Preset（保存した順） |
+| | 12から | 11から | User Preset（一覧の順） |
 | ModelingSynth2 | 1〜8 | 0〜7 | Manual Preset |
 | | 9〜19 | 8〜18 | Factory Preset |
-| | 20から | 19から | User Preset（保存した順） |
+| | 20から | 19から | User Preset（一覧の順） |
 
-番号を1から数えるか0から数えるかは、コントローラーによって違います。User Presetを消すと、その後ろの番号が1つずつ前にずれます。
+番号を1から数えるか0から数えるかは、コントローラーによって違います。
 
 ## 外部のMIDIつまみで動かす（ModelingSynth1）
 
@@ -240,7 +240,7 @@ Each app uses the same sound engine and screen as the Mac version with the same 
 - If the window does not appear, install Microsoft's free [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/consumer/). Windows 11 already includes it.
 - Open the settings with the gear at the top right or `Ctrl+,`.
 - Latency and CPU load depend on your PC. The settings show the latency under `Audio Output`.
-- Presets and settings are saved in `%APPDATA%\ModelingSynth1` and `%APPDATA%\ModelingSynth2`.
+- Settings are stored in `%APPDATA%\ModelingSynth1` and `%APPDATA%\ModelingSynth2`.
 
 Please tell us in [Issues](../../issues) whether it worked, with your Windows version and MIDI device.
 
@@ -278,12 +278,10 @@ Numbers follow the order of the preset list. Some controllers count from 1 and o
 | App | Counting from 1 | Counting from 0 | Presets |
 |---|---|---|---|
 | ModelingSynth1 | 1–11 | 0–10 | Manual Presets |
-| | 12 and up | 11 and up | User Presets, in the order saved |
+| | 12 and up | 11 and up | User Presets, in list order |
 | ModelingSynth2 | 1–8 | 0–7 | Manual Presets |
 | | 9–19 | 8–18 | Factory Presets |
-| | 20 and up | 19 and up | User Presets, in the order saved |
-
-Deleting a User Preset moves the ones after it up by one.
+| | 20 and up | 19 and up | User Presets, in list order |
 
 **External MIDI knobs (ModelingSynth1).** From version 0.2.2 a MIDI controller such as Launch Control 3 can turn the on-screen knobs. Set it to send these CC numbers on **channel 16**:
 
