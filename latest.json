@@ -15,15 +15,19 @@
     }
   },
   "2": {
-    "version": "0.2.5",
+    "version": "0.2.4",
     "notes": {
       "ja": [
-        "音をつなげて吹いても、音が替わるたびに鳴り直すように聞こえるのを直しました",
-        "version 0.2.4では、音色、プリセット名の横の矢印、MIDIでのプリセットの切り替えを追加しました"
+        "音色を追加",
+        "プリセット名の横の矢印で、前後のプリセットに移れるようになりました",
+        "設定の「MIDI設定」に「プログラムチェンジを受ける」を追加しました。MIDIでプリセットを切り替えられます。最初はオフです",
+        "音をつなげて吹いても、音が替わるたびに鳴り直すように聞こえるのを直しました"
       ],
       "en": [
-        "Fixed: slurred notes no longer sound retriggered at every note change",
-        "Version 0.2.4 added a new preset, preset arrows and preset switching over MIDI"
+        "New preset added",
+        "Step through presets with the arrows next to the preset name",
+        "New “Receive Program Change” in MIDI Settings: switch presets over MIDI. Off by default",
+        "Fixed: slurred notes no longer sound retriggered at every note change"
       ]
     }
   },
