@@ -95,6 +95,8 @@ version 0.2.2から、Launch Control 3などのMIDIコントローラーで、�
 
 **[ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf)**（「ModelingSynth1」の説明書、51ページ）
 
+英語版: [ModelingSynth1_SoundMaking_EN.pdf](ModelingSynth1_SoundMaking_EN.pdf)（内容とページの並びは同じ）
+
 ツマミの説明（ブロックごと）、フィルターとWOTの仕組み、矩形波・正弦波・三角波・ノコギリ波の作り方を載せています。修正の記録は[更新履歴](CHANGELOG.md)にあります。
 
 ## 使う前に知っておいてほしいこと
@@ -166,6 +168,8 @@ Previous versions:
 - Choose Off in the same setting to pass these CCs to the sound engine instead.
 - This has not been tested on a real Launch Control 3 yet. Please report problems in [Issues](../../issues).
 
+**Manual (ModelingSynth1).** [ModelingSynth1_SoundMaking_EN.pdf](ModelingSynth1_SoundMaking_EN.pdf), 51 pages: every control, how the filters and WOT work, and how to make square, sine, triangle and sawtooth waves. A [Japanese version](ModelingSynth1_SoundMaking.pdf) is also available. There is no manual for ModelingSynth2 yet.
+
 **Please note**
 
 - This is a model based on the circuit diagram. It has not been compared with a real unit, so it may sound different or behave unexpectedly.
@@ -174,4 +178,4 @@ Previous versions:
 - Loud sounds can occur suddenly. Start with a low volume, especially with headphones.
 - Bluetooth headphones add a noticeable delay. Use a wired connection for playing.
 
-Free to use, and there are no restrictions on redistribution. Provided as is, with no warranty. The source code is not public. This is an independent project, not affiliated with Computone. The [manual](ModelingSynth1_SoundMaking.pdf) is in Japanese.
+Free to use, and there are no restrictions on redistribution. Provided as is, with no warranty. The source code is not public. This is an independent project, not affiliated with Computone.
