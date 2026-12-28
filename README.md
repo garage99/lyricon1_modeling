@@ -12,7 +12,7 @@
 
 **[「ModelingSynth1」をダウンロード（Mac用、version 0.2.4）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-mac.zip)**
 
-**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.4）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)**
+**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.5）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.5-mac.zip)**
 
 **[「ModelingSynth1」のWindows版（試作、version 0.2.4）をダウンロード](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-windows.zip)**
 
@@ -20,12 +20,13 @@
 
 **うまくダウンロードできないとき**（zipが1KBもない、エラーが出るなど）は、[全部入りのzip（約5MB）](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main)を試してください。`download` フォルダの中に、アプリのzipが入っています。
 
-前の版も残してあります。
+1つ前の版:
 
-- version 0.2.3: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip) / [ModelingSynth1のWindows版](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)
-- version 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip) / [ModelingSynth1のWindows版](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
-- version 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
-- version 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
+- [ModelingSynth1（Mac用、version 0.2.3）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip)
+- [ModelingSynth2（Mac用、version 0.2.4）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)
+- [ModelingSynth1のWindows版（試作、version 0.2.3）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)
+
+それより古い版は、downloadフォルダにあります（[ModelingSynth1](https://github.com/garage99/lyricon1_modeling/tree/main/download/ModelingSynth1) / [ModelingSynth2](https://github.com/garage99/lyricon1_modeling/tree/main/download/ModelingSynth2)）。ファイル名を押し、次の画面の右上にあるダウンロードのボタンを押してください。
 
 | 項目 | 内容 |
 |---|---|
@@ -192,18 +193,19 @@ Software synthesizers for Mac (with a trial Windows version of ModelingSynth1): 
 
 **[Download ModelingSynth1 (Mac, version 0.2.4)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-mac.zip)**
 
-**[Download ModelingSynth2 (Mac, version 0.2.4)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)**
+**[Download ModelingSynth2 (Mac, version 0.2.5)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.5-mac.zip)**
 
 **[Download ModelingSynth1 for Windows (trial, version 0.2.4)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-windows.zip)**: please read [the notes below](#windows-trial) first.
 
 Each zip file is about 300–400 KB. If a download fails or the file is less than 1 KB, try [everything in one zip (about 5 MB)](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main). The apps are in its `download` folder.
 
-Previous versions:
+Previous version of each app:
 
-- 0.2.3: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip) / [ModelingSynth1 for Windows](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)
-- 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip) / [ModelingSynth1 for Windows](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
-- 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
-- 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
+- [ModelingSynth1 (Mac, version 0.2.3)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip)
+- [ModelingSynth2 (Mac, version 0.2.4)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)
+- [ModelingSynth1 for Windows (trial, version 0.2.3)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)
+
+Older versions are in the download folder ([ModelingSynth1](https://github.com/garage99/lyricon1_modeling/tree/main/download/ModelingSynth1) / [ModelingSynth2](https://github.com/garage99/lyricon1_modeling/tree/main/download/ModelingSynth2)). Click a file name, then the download button at the top right of the next page.
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. A trial Windows version of ModelingSynth1 is available (Windows 10 or later, 64-bit). There is no Windows version of ModelingSynth2.
 

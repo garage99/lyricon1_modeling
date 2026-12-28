@@ -2,6 +2,21 @@
 
 アプリと、説明書 [ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
 
+## version 0.2.5
+
+### アプリ（ModelingSynth2、Mac版）
+
+- 音をつなげて吹いても、音が替わるたびに鳴り直すように聞こえるのを修正。音が替わるたびに約3.4ミリ秒息を切る処理（音の切れ目）をなくした。トリルでの音量の変動は、約5〜6dBから1dB未満になった（計算）
+
+### 公開ページ
+
+- 「前の版」に載せるのを、1つ前の版だけにした。それより古い版は、これまでどおり `download` フォルダにある
+
+**English**
+
+- ModelingSynth2 (Mac): slurred notes no longer sound retriggered. The breath was being cut for about 3.4 ms at every note change; this has been removed
+- The download page now lists only the previous version of each app. Older versions are still in the `download` folder
+
 ## version 0.2.4
 
 ### アプリ（ModelingSynth1・ModelingSynth2、Mac版）
