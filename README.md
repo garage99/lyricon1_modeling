@@ -12,7 +12,7 @@
 
 **[「ModelingSynth1」をダウンロード（Mac用、version 0.2.3）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip)**
 
-**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.2）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip)**
+**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.3）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip)**
 
 **[「ModelingSynth1」のWindows版（試作、version 0.2.3）をダウンロード](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)**
 
@@ -22,7 +22,7 @@
 
 前の版も残してあります。
 
-- version 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth1のWindows版](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
+- version 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip) / [ModelingSynth1のWindows版](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
 - version 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
 - version 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
 
@@ -106,7 +106,7 @@ version 0.2では、起動するたびに、聞かずに確認していました
 - **まず試す:** 画面右下の鍵盤を押すと音が出ます。`Test Breath` は息の強さです
 - **MIDI機器をつなぐ:** 右上の歯車で設定を開き、`MIDI Input` で使う機器にチェックを付けます
 - **息:** CC2（ブレス）かCC11を自動で受けます。どちらもなければ、鍵盤の強さで鳴ります
-- **リップ:** 設定の「Lip」で、ピッチベンドかCCを選びます。CCの番号は「Lip CC」で選びます（ModelingSynth2では、名前が「リップの入力」「リップのCC」です）
+- **リップ:** 設定の「Lip」で、ピッチベンドかCCを選びます。CCの番号は「Lip CC」で選びます（Windows版の0.2.2では、名前が「リップの入力」「リップのCC」です）
 - **音の出口:** 設定の `Audio Output` で選びます
 - **音の作り方（ModelingSynth1、version 0.2.3から）:** 設定の「音源」で選びます。「回路モデリング」（初期値）は、今までと同じ音です。「実機調整」は、tone colorの波形とloudnessの歪み方を、実機の録音と記述に近づけます
 - **音が止まらないとき:** `Panic` を押します
@@ -164,7 +164,7 @@ Software synthesizers for Mac (with a trial Windows version of ModelingSynth1): 
 
 **[Download ModelingSynth1 (Mac, version 0.2.3)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip)**
 
-**[Download ModelingSynth2 (Mac, version 0.2.2)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip)**
+**[Download ModelingSynth2 (Mac, version 0.2.3)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip)**
 
 **[Download ModelingSynth1 for Windows (trial, version 0.2.3)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)**: please read [the notes below](#windows-trial) first.
 
@@ -172,7 +172,7 @@ Each zip file is about 300–400 KB. If a download fails or the file is less tha
 
 Previous versions:
 
-- 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth1 for Windows](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
+- 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip) / [ModelingSynth1 for Windows](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
 - 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
 - 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
 
