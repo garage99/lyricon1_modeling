@@ -14,6 +14,13 @@
 - 「オクターブ」をなくした。前に変えていた場合も0に戻るので、コントローラー側で変えてください
 - 設定の一番上に、アプリ名、版、ビルド日を表示。各まとまりを開け閉めできるようにした
 
+### アプリ（ModelingSynth2、Mac版）
+
+- 設定の名前を、Breath、Lip、Lip CC、ベンド、MIDI chに変えた。「VCOの揺れ」を、一番下の「その他」に移した
+- 「オクターブ」をなくした。前に変えていた場合も0に戻るので、コントローラー側で変えてください
+- 「音の切れ目」をなくし、「あり（実機どおり）」に固定した
+- 設定の一番上に、アプリ名、版、ビルド日を表示。各まとまりを開け閉めできるようにした
+
 ### 説明書（日本語版・英語版）
 
 - 26ページ: リップの信号の選び方を、新しい設定の名前に合わせた
@@ -24,6 +31,7 @@
 
 - ModelingSynth1 (Mac): new “Model” menu in Settings. “Circuit modeling” (default) sounds the same as 0.2.2. “Matched to hardware” brings the tone color waveform and the loudness distortion closer to recordings and descriptions of the original instrument. The tone color was fitted at C4 only, and the point where loudness starts to distort is an estimate
 - Settings were tidied up: “External knobs” moved to “Other” at the bottom, “Octave” was removed (it returns to 0; change the octave on your controller), the default “Lip CC” is now 3, the app name, version and build date are shown at the top, and each section can be folded
+- ModelingSynth2 (Mac): the same tidied-up settings. “VCO drift” moved to “Other”, “Octave” was removed, and “Key blanking” is now always on, as on the original instrument
 - Manual (Japanese and English): updated pages 26, 35 and 49, and added page 52 about the two models
 
 ## 2026-12-28
