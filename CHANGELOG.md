@@ -2,6 +2,16 @@
 
 アプリと、説明書 [ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
 
+## 2026-12-28
+
+### 説明書
+
+- 英語版 [ModelingSynth1_SoundMaking_EN.pdf](ModelingSynth1_SoundMaking_EN.pdf) を追加（51ページ。内容とページの並びは日本語版と同じ。日本語版は変わっていません）
+
+**English**
+
+- The ModelingSynth1 manual is now available in English: [ModelingSynth1_SoundMaking_EN.pdf](ModelingSynth1_SoundMaking_EN.pdf) (51 pages, same contents as the Japanese version)
+
 ## version 0.2.2
 
 ### アプリ（ModelingSynth1）
