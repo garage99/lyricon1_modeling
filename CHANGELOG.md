@@ -31,6 +31,7 @@
 - ダウンロードの表記を「ModelingSynth1_mac-v0.2.4」の形にした。zipのファイル名は変わらない
 - 前の版の一覧をなくした。前の版は、これまでどおり `download` フォルダにある
 - Windows版の「試作」の表記を外した
+- 公開ページと、説明書（日本語・英語）2ページの画面の画像を差し替え
 
 **English**
 
@@ -38,6 +39,7 @@
 - ModelingSynth2 (Mac) was replaced on 2026-12-28 (build 14, still version 0.2.4): slurred notes no longer sound retriggered at every note change. If you have the earlier 0.2.4, the app will not notify you, so please download it again
 - The update check now compares the third number of the version like a decimal (0.2.3 < 0.2.35 < 0.2.4)
 - Added a note about the brief Windows test to the README
+- Replaced the screenshots in the README and on page 2 of the manual
 - First trial version of ModelingSynth2 for Windows, with the same contents as the Mac version 0.2.4 (build 14)
 - Download links are now labeled like “ModelingSynth1_mac-v0.2.4” (the zip file names are unchanged), previous versions are no longer listed (they are still in the `download` folder), and the Windows versions are no longer labeled “trial”
 
