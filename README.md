@@ -14,7 +14,7 @@
 
 **[「ModelingSynth2」をダウンロード（Mac用、version 0.2.4）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)**
 
-**[「ModelingSynth1」のWindows版（試作、version 0.2.3）をダウンロード](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)**
+**[「ModelingSynth1」のWindows版（試作、version 0.2.4）をダウンロード](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-windows.zip)**
 
 押すとzipファイルのダウンロードが始まります。大きさは約300〜400KBです。Windows版は試作で、[下の説明](#windows版試作)を先に読んでください。
 
@@ -22,7 +22,7 @@
 
 前の版も残してあります。
 
-- version 0.2.3: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip)
+- version 0.2.3: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip) / [ModelingSynth1のWindows版](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)
 - version 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip) / [ModelingSynth1のWindows版](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
 - version 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
 - version 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
@@ -36,17 +36,24 @@
 
 ## Windows版（試作）
 
-「ModelingSynth1」だけの試作です。音の計算と画面は、Mac版の0.2.3と同じものを使っています。Mac版の0.2.4で加わった、プリセットの矢印とプログラムチェンジはまだありません。
+「ModelingSynth1」だけの試作です。音の計算と画面は、Mac版の0.2.4と同じものを使っています。
+
+> **ご注意（ModelingSynth1のWindows版）**
+>
+> - Lenovo ThinkPad P14s（第10世代 Core i5 1.7GHz）で簡易テストをしました
+> - 内蔵スピーカーとヘッドフォン出力で、大きなレイテンシはありませんでした
+> - 自己判断でお使いください
 
 **どこまで確かめたか**
 
-- 0.2.3の起動と画面の表示は、GitHubのWindowsマシン（Windows Server 2025）で確認しました
-- 0.2.3を仕上げる前の試し版を、Windows 11のノートパソコン1台（Core i5-10310U）で使い、起動、ウインドコントローラー（MWiC）の接続、演奏を確認しました。音の遅れは設定の表示で約12ミリ秒でした。音の出し方とMIDIの受け取り方は、0.2.3でも同じです
+- 0.2.4の起動と画面の表示は、GitHubのWindowsマシン（Windows Server 2025）で確認しました
+- 上の簡易テストは、Windows 11で、0.2.3を仕上げる前の試し版を使って行いました。起動、ウインドコントローラー（MWiC）の接続、演奏を確認し、音の遅れは設定の表示で約12ミリ秒でした。音の出し方は0.2.4でも同じです
 - 音の計算は、Mac版と同じプログラムを使い、Windowsでの結果がLinuxで動かした結果と一致しました
 
 **まだ確かめていないこと**
 
 - ほかのパソコン、Windows 10、ほかのMIDI機器
+- 0.2.4で加わったプログラムチェンジでの切り替えを、実際のMIDI機器で使うこと
 - メニューの「音」→「遅れを最小にする」の動作。オンの間は、ほかのアプリの音が止まります。初めて使うときは音量を下げておいてください
 
 **起動のしかた**
@@ -113,7 +120,7 @@ version 0.2では、起動するたびに、聞かずに確認していました
 - **音が止まらないとき:** `Panic` を押します
 - **CPUのメーター:** `Panic` の横に、音の計算の負荷が出ます（version 0.2.2から）。80%を超えると赤くなり、100%を超えると音が途切れます
 
-## プリセットを切り替える（Mac版、version 0.2.4から）
+## プリセットを切り替える（version 0.2.4から）
 
 - **矢印:** プリセット名の横の上下の矢印で、前後のプリセットに移ります。端まで行くと、反対の端に移ります
 - **MIDIで切り替える:** 設定の「MIDI設定」にある「プログラムチェンジを受ける」を「オン」にします。最初は「オフ」です
@@ -187,13 +194,13 @@ Software synthesizers for Mac (with a trial Windows version of ModelingSynth1): 
 
 **[Download ModelingSynth2 (Mac, version 0.2.4)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)**
 
-**[Download ModelingSynth1 for Windows (trial, version 0.2.3)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)**: please read [the notes below](#windows-trial) first.
+**[Download ModelingSynth1 for Windows (trial, version 0.2.4)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-windows.zip)**: please read [the notes below](#windows-trial) first.
 
 Each zip file is about 300–400 KB. If a download fails or the file is less than 1 KB, try [everything in one zip (about 5 MB)](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main). The apps are in its `download` folder.
 
 Previous versions:
 
-- 0.2.3: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip)
+- 0.2.3: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.3-mac.zip) / [ModelingSynth1 for Windows](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.3-windows.zip)
 - 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip) / [ModelingSynth1 for Windows](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
 - 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
 - 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
@@ -202,17 +209,24 @@ Previous versions:
 
 ### Windows (trial)
 
-This is a trial build of ModelingSynth1 only. It uses the same sound engine and screen as the Mac version 0.2.3. The preset arrows and Program Change added in Mac version 0.2.4 are not in it yet.
+This is a trial build of ModelingSynth1 only. It uses the same sound engine and screen as the Mac version 0.2.4.
+
+> **Please note (ModelingSynth1 for Windows)**
+>
+> - Briefly tested on a Lenovo ThinkPad P14s (10th-generation Core i5, 1.7 GHz).
+> - There was no significant latency through the built-in speakers or the headphone output.
+> - Please use it at your own discretion.
 
 **What has been checked**
 
-- Startup and the screen of 0.2.3 were checked on a GitHub Windows machine (Windows Server 2025).
-- A test build made just before 0.2.3 was used on one Windows 11 laptop (Core i5-10310U): startup, connecting a wind controller (MWiC) and playing all worked. The settings showed a latency of about 12 ms. Sound output and MIDI input work the same way in 0.2.3.
+- Startup and the screen of 0.2.4 were checked on a GitHub Windows machine (Windows Server 2025).
+- The brief test above was done on Windows 11 with a test build made just before 0.2.3: startup, connecting a wind controller (MWiC) and playing all worked. The settings showed a latency of about 12 ms. Sound output works the same way in 0.2.4.
 - The sound engine is the same code as the Mac version. Its results on Windows matched the same code run on Linux.
 
 **Not checked yet**
 
 - Other PCs, Windows 10 and other MIDI devices.
+- Switching presets with Program Change (new in 0.2.4) from a real MIDI device.
 - **Sound → Minimum Latency** in the menu bar. It silences other apps while it is on. Turn the volume down before you try it for the first time.
 
 **How to start**
@@ -255,7 +269,7 @@ Please tell us in [Issues](../../issues) whether it worked, with your Windows ve
 
 **Model (ModelingSynth1, from 0.2.3).** Choose it under Settings → Sound Engine. “Circuit modeling” (default) sounds the same as before. “Matched to hardware” brings the tone color waveform and the loudness distortion closer to recordings and descriptions of the original instrument.
 
-**Switching presets (Mac, from 0.2.4).** The up and down arrows next to the preset name move to the previous or next preset, wrapping around at the ends. To switch over MIDI, set Settings → MIDI Settings → Receive Program Change to On (it is Off by default):
+**Switching presets (from 0.2.4).** The up and down arrows next to the preset name move to the previous or next preset, wrapping around at the ends. To switch over MIDI, set Settings → MIDI Settings → Receive Program Change to On (it is Off by default):
 
 - **Program Change** selects a preset by number. Numbers that are not in the list do nothing.
 - **CC96** moves to the next preset and **CC97** to the previous one, each time a value of 1 or more arrives.
