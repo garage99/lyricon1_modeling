@@ -11,7 +11,16 @@
 - 設定の「MIDI設定」に「プログラムチェンジを受ける」を追加。最初はオフ。オンにすると、プログラムチェンジの番号でプリセットを選べる。CC96で次へ、CC97で前へ移る
 - 更新の確認で、版の3つ目の数字を小数のように比べるようにした（0.2.35のような番号のあとの版も、新しい版と判定するため）
 
-Windows版は0.2.3のままです。
+### Windows版（ModelingSynth1、試作）
+
+- Mac版の0.2.4と同じ中身（音色、プリセットの矢印、プログラムチェンジ、更新の確認）
+- 公開ページに、簡易テストをしたパソコンと結果の注意書きを追加
+
+**English**
+
+- ModelingSynth1 and ModelingSynth2 (Mac), and ModelingSynth1 for Windows (trial): a new preset, arrows next to the preset name for stepping through presets, and “Receive Program Change” in MIDI Settings (off by default; CC96 = next, CC97 = previous)
+- The update check now compares the third number of the version like a decimal (0.2.3 < 0.2.35 < 0.2.4)
+- Added a note about the brief Windows test to the README
 
 ## version 0.2.3
 
