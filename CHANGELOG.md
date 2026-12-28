@@ -4,6 +4,10 @@
 
 ## 2026-12-28
 
+### 公開ページ
+
+- ダウンロードのリンクを押すと「Error loading page」と出ることがあったため、zipを直接開くリンクに変えました（Download links now go straight to the zip files, because they sometimes showed "Error loading page"）
+
 ### 説明書
 
 - 英語版 [ModelingSynth1_SoundMaking_EN.pdf](ModelingSynth1_SoundMaking_EN.pdf) を追加（51ページ。内容とページの並びは日本語版と同じ。日本語版は変わっていません）
