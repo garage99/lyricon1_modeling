@@ -2,6 +2,17 @@
 
 アプリと、説明書 [ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
 
+## version 0.2.4
+
+### アプリ（ModelingSynth1・ModelingSynth2、Mac版）
+
+- 音色を追加
+- プリセット名の横に、前後のプリセットへ移る上下の矢印を追加
+- 設定の「MIDI設定」に「プログラムチェンジを受ける」を追加。最初はオフ。オンにすると、プログラムチェンジの番号でプリセットを選べる。CC96で次へ、CC97で前へ移る
+- 更新の確認で、版の3つ目の数字を小数のように比べるようにした（0.2.35のような番号のあとの版も、新しい版と判定するため）
+
+Windows版は0.2.3のままです。
+
 ## version 0.2.3
 
 ### アプリ（ModelingSynth1、Mac版）
