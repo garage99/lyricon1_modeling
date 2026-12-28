@@ -2,22 +2,41 @@
 
 アプリと、説明書 [ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
 
-## 2026-12-28
+## version 0.2.3
 
-### Windows版 version 0.2.2.1（ModelingSynth1、試作）
+### アプリ（ModelingSynth1、Mac版）
 
+- 設定に「音の作り方」を追加。「回路モデリング」（初期値）は0.2.2と同じ音。「実機調整」は、tone colorの波形とloudnessの歪み方を、実機の録音と記述に近づける
+  - tone colorは、公開されている実機の動画から測ったC4の倍音に合わせた。奇数倍音の差は、6.7dBから0.8dBに縮まった（計算）
+  - loudnessは、強く吹いたとき5あたりから歪む（推定。実機の記述には食い違いがある）
+- 設定の名前を、Breath、Lip、Lip CC、ベンド、MIDI chに変えた。Lip CCの最初の番号を1から3に変えた（リップにCCを使っている人の番号は変わらない）
+- 「外部つまみ」を、一番下の「その他」に移した
+- 「オクターブ」をなくした。前に変えていた場合も0に戻るので、コントローラー側で変えてください
+- 設定の一番上に、アプリ名、版、ビルド日を表示。各まとまりを開け閉めできるようにした
+
+### Windows版（ModelingSynth1、試作）
+
+- Mac版の0.2.3と同じ中身（「音の作り方」、設定の整理、ビルド日の表示）
 - 音の遅れを短くした（確認したパソコンでは、設定の表示が約20ミリ秒から約12ミリ秒に）
-- 音の計算の負荷を約半分にした。音色は変わらない
+- 音の計算の負荷を減らした（確認したパソコンでは、最大110%ほどから30%ほどに）。「回路モデリング」の音は0.2.2と同じ
 - CPUのメーターが、実際より大きく出ることがあったのを修正
-- メニューの「音」に「遅れを最小にする」を追加（実際のパソコンでは未確認）
-- Windows 11のノートパソコン1台で、起動、ウインドコントローラーの接続、演奏を確認
+- メニューの「音」に「遅れを最小にする」を追加（実際のパソコンでは未確認。最初はオフ）
+- 仕上げる前の試し版を、Windows 11のノートパソコン1台で使い、起動、ウインドコントローラーの接続、演奏を確認
+
+### 説明書（日本語版・英語版）
+
+- 26ページ: リップの信号の選び方を、新しい設定の名前に合わせた
+- 35・49ページ: tone colorとloudnessの説明に、2つのモードの違いを追加
+- 52ページ: 「音の作り方：回路モデリングと実機調整」を追加
 
 **English**
 
-- Shorter latency (from about 20 ms to about 12 ms on the PC we checked) and about half the CPU load for the sound engine. The sound itself is unchanged
-- Fixed the CPU meter sometimes reading too high
-- New "Minimum Latency" in the Sound menu (not yet tested on a real PC)
-- Startup, connecting a wind controller and playing were checked on one Windows 11 laptop
+- ModelingSynth1 (Mac): new “Model” menu in Settings. “Circuit modeling” (default) sounds the same as 0.2.2. “Matched to hardware” brings the tone color waveform and the loudness distortion closer to recordings and descriptions of the original instrument. The tone color was fitted at C4 only, and the point where loudness starts to distort is an estimate
+- Settings were tidied up: “External knobs” moved to “Other” at the bottom, “Octave” was removed (it returns to 0; change the octave on your controller), the default “Lip CC” is now 3, the app name, version and build date are shown at the top, and each section can be folded
+- ModelingSynth1 for Windows (trial): the same changes as the Mac version, plus shorter latency (from about 20 ms to about 12 ms on the PC we checked), a lower CPU load (from a peak of about 110% to about 30% on that PC), a fix for the CPU meter sometimes reading too high, and a new “Minimum Latency” in the Sound menu (off by default, not yet tested on a real PC). A test build made just before 0.2.3 was checked on one Windows 11 laptop with a wind controller
+- Manual (Japanese and English): updated pages 26, 35 and 49, and added page 52 about the two models
+
+## 2026-12-28
 
 ### Windows版（ModelingSynth1、試作）
 
