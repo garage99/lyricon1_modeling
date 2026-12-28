@@ -16,6 +16,8 @@
 
 押すとzipファイルのダウンロードが始まります。大きさは約300KBです。
 
+**うまくダウンロードできないとき**（zipが1KBもない、エラーが出るなど）は、[全部入りのzip（約5MB）](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main)を試してください。`download` フォルダの中に、2つのアプリのzipが入っています。
+
 前の版も残してあります。
 
 - version 0.2.1: [ModelingSynth1](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
@@ -127,7 +129,7 @@ Software synthesizers for Mac: **ModelingSynth1** models the 1970s **Lyricon I**
 
 **[Download ModelingSynth2 (Mac, version 0.2.2)](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip)**
 
-Each zip file is about 300 KB.
+Each zip file is about 300 KB. If a download fails or the file is less than 1 KB, try [everything in one zip (about 5 MB)](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main). Both apps are in its `download` folder.
 
 Previous versions:
 
