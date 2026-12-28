@@ -1,14 +1,14 @@
 {
   "1": {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "notes": {
       "ja": [
-        "外部のMIDIつまみ（Launch Control 3など）で、画面のつまみを動かせるようになりました。CCの番号は公開ページにあります",
-        "Panicの横に、CPUの負荷のメーターを付けました"
+        "設定の「音の作り方」で「実機調整」を選べるようになりました。tone colorの波形と、loudnessを上げたときの歪み方が、実機の録音と記述に近づきます。最初は今までと同じ「回路モデリング」です",
+        "設定を整理しました。息は「Breath」、リップは「Lip」「Lip CC」です。Lip CCの最初の番号は3になりました（選んである番号は変わりません）。「外部つまみ」は一番下の「その他」に移しました。「オクターブ」はなくしたので、コントローラー側で変えてください"
       ],
       "en": [
-        "You can now turn the on-screen knobs from an external MIDI controller such as Launch Control 3. The CC numbers are on the download page",
-        "New CPU load meter next to Panic"
+        "New “Model” menu in Settings. “Matched to hardware” brings the tone color waveform and the loudness distortion closer to recordings and descriptions of the original instrument. The default is still “Circuit modeling”, the same sound as before",
+        "Settings are tidied up. The default “Lip CC” is now 3 (a CC you already chose stays the same). “External knobs” moved to “Other” at the bottom. “Octave” is gone; change the octave on your controller"
       ]
     }
   },
