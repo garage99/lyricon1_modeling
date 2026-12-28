@@ -45,5 +45,16 @@
         "New “Receive Program Change” in MIDI Settings: switch presets over MIDI. Off by default"
       ]
     }
+  },
+  "2-win": {
+    "version": "0.2.4",
+    "notes": {
+      "ja": [
+        "Windows版の最初の試作です"
+      ],
+      "en": [
+        "First trial version for Windows"
+      ]
+    }
   }
 }
