@@ -4,6 +4,21 @@
 
 ## 2026-12-28
 
+### Windows版 version 0.2.2.1（ModelingSynth1、試作）
+
+- 音の遅れを短くした（確認したパソコンでは、設定の表示が約20ミリ秒から約12ミリ秒に）
+- 音の計算の負荷を約半分にした。音色は変わらない
+- CPUのメーターが、実際より大きく出ることがあったのを修正
+- メニューの「音」に「遅れを最小にする」を追加（実際のパソコンでは未確認）
+- Windows 11のノートパソコン1台で、起動、ウインドコントローラーの接続、演奏を確認
+
+**English**
+
+- Shorter latency (from about 20 ms to about 12 ms on the PC we checked) and about half the CPU load for the sound engine. The sound itself is unchanged
+- Fixed the CPU meter sometimes reading too high
+- New "Minimum Latency" in the Sound menu (not yet tested on a real PC)
+- Startup, connecting a wind controller and playing were checked on one Windows 11 laptop
+
 ### Windows版（ModelingSynth1、試作）
 
 - ModelingSynth1のWindows版を、試作として公開。音の計算と画面はMac版の0.2.2と同じ。起動と画面はGitHubのWindowsマシンで、音の出口は互換ソフト（Wine）でだけ確認。ふつうのWindowsパソコンでの音とMIDIは未確認。くわしくは[公開ページ](README.md#windows版試作)

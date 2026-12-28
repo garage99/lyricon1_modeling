@@ -24,13 +24,17 @@
     }
   },
   "1-win": {
-    "version": "0.2.2",
+    "version": "0.2.2.1",
     "notes": {
       "ja": [
-        "Windows版の最初の試作です"
+        "音の遅れを短くし、CPUの負荷を約半分にしました。音色は変わりません",
+        "CPUのメーターが、実際より大きく出ることがあったのを直しました",
+        "メニューの「音」に「遅れを最小にする」を追加しました（試験中）"
       ],
       "en": [
-        "First trial version for Windows"
+        "Shorter latency and about half the CPU load. The sound itself is unchanged",
+        "Fixed the CPU meter sometimes reading too high",
+        "New \"Minimum Latency\" in the Sound menu (experimental)"
       ]
     }
   }

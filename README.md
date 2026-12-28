@@ -14,7 +14,7 @@
 
 **[「ModelingSynth2」をダウンロード（Mac用、version 0.2.2）](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip)**
 
-**[「ModelingSynth1」のWindows版（試作、version 0.2.2）をダウンロード](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)**
+**[「ModelingSynth1」のWindows版（試作、version 0.2.2.1）をダウンロード](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2.1-windows.zip)**
 
 押すとzipファイルのダウンロードが始まります。大きさは約300〜400KBです。Windows版は試作で、[下の説明](#windows版試作)を先に読んでください。
 
@@ -22,6 +22,7 @@
 
 前の版も残してあります。
 
+- Windows版 version 0.2.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
 - version 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
 - version 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
 
@@ -30,7 +31,7 @@
 | 対応 | macOS 12以降 |
 | 動作を確認したMac | Appleシリコン（M4 Pro）のみ |
 | Intel Mac | 動くように作っていますが、**実機では検証していません** |
-| Windows | ModelingSynth1だけ、試作があります（Windows 10以降の64ビット版）。**実際のパソコンでの音とMIDIは確認していません**。ModelingSynth2はありません |
+| Windows | ModelingSynth1だけ、試作があります（Windows 10以降の64ビット版）。確認したパソコンは1台だけです。ModelingSynth2はありません |
 
 ## Windows版（試作）
 
@@ -38,10 +39,13 @@
 
 **どこまで確かめたか**
 
-- 起動と画面の表示は、GitHubのWindowsマシン（Windows Server 2025）で確認しました
+- Windows 11のノートパソコン1台（Core i5-10310U）で、起動、ウインドコントローラー（MWiC）の接続、演奏を確認しました。音の遅れは設定の表示で約12ミリ秒でした
 - 音の計算は、Mac版と同じプログラムを使い、Windowsでの結果がLinuxで動かした結果と一致しました
-- 音の出口は、Windowsのアプリを動かす互換ソフト（Wine）でだけ確認しました
-- **ふつうのWindowsパソコンで音が出るか、MIDI機器がつながるかは、確認していません**
+
+**まだ確かめていないこと**
+
+- ほかのパソコン、Windows 10、ほかのMIDI機器
+- メニューの「音」→「遅れを最小にする」の動作。オンの間は、ほかのアプリの音が止まります。初めて使うときは音量を下げておいてください
 
 **起動のしかた**
 
@@ -55,6 +59,7 @@
 - MIDI機器をほかのアプリが使っていると、つながらないことがあります。そのアプリを終了してから、開き直してください
 - 画面が出ないときは、Microsoftの [WebView2 ランタイム](https://developer.microsoft.com/microsoft-edge/webview2/consumer/)（無料）が必要です。Windows 11には最初から入っています
 - 設定は、右上の歯車か `Ctrl+,` で開きます
+- 音の遅れとCPUの負荷は、パソコンによって変わります。遅れの目安は、設定の `Audio Output` の下に出ます
 - 音色と設定は `%APPDATA%\ModelingSynth1` に保存します
 
 動いたか動かなかったかを、[Issues](../../issues)で教えてもらえると助かります。Windowsの版と、つないだMIDI機器の名前もお願いします。
@@ -158,12 +163,13 @@ Software synthesizers for Mac (with a trial Windows version of ModelingSynth1): 
 
 **[Download ModelingSynth2 (Mac, version 0.2.2)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip)**
 
-**[Download ModelingSynth1 for Windows (trial, version 0.2.2)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)**: please read [the notes below](#windows-trial) first.
+**[Download ModelingSynth1 for Windows (trial, version 0.2.2.1)](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2.1-windows.zip)**: please read [the notes below](#windows-trial) first.
 
 Each zip file is about 300–400 KB. If a download fails or the file is less than 1 KB, try [everything in one zip (about 5 MB)](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main). The apps are in its `download` folder.
 
 Previous versions:
 
+- 0.2.2 for Windows: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.2-windows.zip)
 - 0.2.1: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
 - 0.2: [ModelingSynth1](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
 
@@ -175,10 +181,13 @@ This is a trial build of ModelingSynth1 only. It uses the same sound engine and 
 
 **What has been checked**
 
-- Startup and the screen were checked on a GitHub Windows machine (Windows Server 2025).
+- Startup, connecting a wind controller (MWiC) and playing were checked on one Windows 11 laptop (Core i5-10310U). The settings showed a latency of about 12 ms.
 - The sound engine is the same code as the Mac version. Its results on Windows matched the same code run on Linux.
-- Sound output was checked only in Wine, a compatibility layer that runs Windows apps.
-- **Sound and MIDI have not been tested on an ordinary Windows PC.**
+
+**Not checked yet**
+
+- Other PCs, Windows 10 and other MIDI devices.
+- **Sound → Minimum Latency** in the menu bar. It silences other apps while it is on. Turn the volume down before you try it for the first time.
 
 **How to start**
 
@@ -192,6 +201,7 @@ This is a trial build of ModelingSynth1 only. It uses the same sound engine and 
 - A MIDI device may not connect while another app is using it. Close that app and open ModelingSynth1 again.
 - If the window does not appear, install Microsoft's free [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/consumer/). Windows 11 already includes it.
 - Open the settings with the gear at the top right or `Ctrl+,`.
+- Latency and CPU load depend on your PC. The settings show the latency under `Audio Output`.
 - Presets and settings are saved in `%APPDATA%\ModelingSynth1`.
 
 Please tell us in [Issues](../../issues) whether it worked, with your Windows version and MIDI device.
