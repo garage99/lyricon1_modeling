@@ -1,6 +1,6 @@
 # ModelingSynth1 / ModelingSynth2
 
-1970年代のウインドシンセ **Lyricon I**（Computone）を、回路図回路図をもとにモデリングしたMac用のソフトシンセ「**ModelingSynth1**」と、**Lyricon II** をもとにモデリングした「**ModelingSynth2**」です。ウインドコントローラーやMIDIキーボードで演奏できます。
+1970年代のウインドシンセ **Lyricon I**（Computone）を、回路図をもとにモデリングしたMac用のソフトシンセ「**ModelingSynth1**」と、**Lyricon II** をもとにモデリングした「**ModelingSynth2**」です。ウインドコントローラーやMIDIキーボードで演奏できます。
 
 [English](#english)
 
