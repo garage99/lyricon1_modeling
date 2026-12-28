@@ -7,6 +7,7 @@
 ### 公開ページ
 
 - ダウンロードのリンクを押すと「Error loading page」と出ることがあったため、zipを直接開くリンクに変えました（Download links now go straight to the zip files, because they sometimes showed "Error loading page"）
+- うまくダウンロードできないときのために、別の配信元から取れる「全部入りのzip」のリンクを追加しました（Added a backup link: everything in one zip, served from a different host）
 
 ### 説明書
 
