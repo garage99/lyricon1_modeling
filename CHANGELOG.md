@@ -28,7 +28,9 @@
 
 ### 公開ページ
 
-- 「前の版」に載せるのを、1つ前の版だけにした。それより古い版は、これまでどおり `download` フォルダにある
+- ダウンロードの表記を「ModelingSynth1_mac-v0.2.4」の形にした。zipのファイル名は変わらない
+- 前の版の一覧をなくした。前の版は、これまでどおり `download` フォルダにある
+- Windows版の「試作」の表記を外した
 
 **English**
 
@@ -37,7 +39,7 @@
 - The update check now compares the third number of the version like a decimal (0.2.3 < 0.2.35 < 0.2.4)
 - Added a note about the brief Windows test to the README
 - First trial version of ModelingSynth2 for Windows, with the same contents as the Mac version 0.2.4 (build 14)
-- The download page now lists only the previous version of each app. Older versions are still in the `download` folder
+- Download links are now labeled like “ModelingSynth1_mac-v0.2.4” (the zip file names are unchanged), previous versions are no longer listed (they are still in the `download` folder), and the Windows versions are no longer labeled “trial”
 
 ## version 0.2.3
 
@@ -85,11 +87,11 @@
 
 ### Windows版（ModelingSynth1、試作）
 
-- ModelingSynth1のWindows版を、試作として公開。音の計算と画面はMac版の0.2.2と同じ。起動と画面はGitHubのWindowsマシンで、音の出口は互換ソフト（Wine）でだけ確認。ふつうのWindowsパソコンでの音とMIDIは未確認。くわしくは[公開ページ](README.md#windows版試作)
+- ModelingSynth1のWindows版を、試作として公開。音の計算と画面はMac版の0.2.2と同じ。起動と画面はGitHubのWindowsマシンで、音の出口は互換ソフト（Wine）でだけ確認。ふつうのWindowsパソコンでの音とMIDIは未確認。くわしくは[公開ページ](README.md#windows版)
 
 **English**
 
-- First trial version of ModelingSynth1 for Windows, with the same sound engine and screen as the Mac version 0.2.2. Startup and the screen were checked on a GitHub Windows machine and sound output only in Wine. Sound and MIDI have not been tested on an ordinary Windows PC. See the [README](README.md#windows-trial)
+- First trial version of ModelingSynth1 for Windows, with the same sound engine and screen as the Mac version 0.2.2. Startup and the screen were checked on a GitHub Windows machine and sound output only in Wine. Sound and MIDI have not been tested on an ordinary Windows PC. See the [README](README.md#windows)
 
 ### 公開ページ
 
