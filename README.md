@@ -10,16 +10,16 @@
 
 ## ダウンロード
 
-**[「ModelingSynth1」をダウンロード（Mac用、version 0.2.2）](download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip?raw=true)**
+**[「ModelingSynth1」をダウンロード（Mac用、version 0.2.2）](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip)**
 
-**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.2）](download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip?raw=true)**
+**[「ModelingSynth2」をダウンロード（Mac用、version 0.2.2）](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip)**
 
-押すとzipファイルのダウンロードが始まります。
+押すとzipファイルのダウンロードが始まります。大きさは約300KBです。
 
 前の版も残してあります。
 
-- version 0.2.1: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip?raw=true)
-- version 0.2: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)
+- version 0.2.1: [ModelingSynth1](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
+- version 0.2: [ModelingSynth1](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
 
 | 項目 | 内容 |
 |---|---|
@@ -123,14 +123,16 @@ version 0.2.2から、Launch Control 3などのMIDIコントローラーで、�
 
 Software synthesizers for Mac: **ModelingSynth1** models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** models the **Lyricon II**. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
 
-**[Download ModelingSynth1 (Mac, version 0.2.2)](download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip?raw=true)**
+**[Download ModelingSynth1 (Mac, version 0.2.2)](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth1/ModelingSynth1-0.2.2-mac.zip)**
 
-**[Download ModelingSynth2 (Mac, version 0.2.2)](download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip?raw=true)**
+**[Download ModelingSynth2 (Mac, version 0.2.2)](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth2/ModelingSynth2-0.2.2-mac.zip)**
+
+Each zip file is about 300 KB.
 
 Previous versions:
 
-- 0.2.1: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip?raw=true)
-- 0.2: [ModelingSynth1](download/ModelingSynth1/ModelingSynth1-0.2-mac.zip?raw=true) / [ModelingSynth2](download/ModelingSynth2/ModelingSynth2-0.2-mac.zip?raw=true)
+- 0.2.1: [ModelingSynth1](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth1/ModelingSynth1-0.2.1-mac.zip) / [ModelingSynth2](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth2/ModelingSynth2-0.2.1-mac.zip)
+- 0.2: [ModelingSynth1](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth1/ModelingSynth1-0.2-mac.zip) / [ModelingSynth2](https://raw.githubusercontent.com/garage99/lyricon1_modeling/main/download/ModelingSynth2/ModelingSynth2-0.2-mac.zip)
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
 
