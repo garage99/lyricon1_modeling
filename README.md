@@ -22,8 +22,6 @@
 
 **うまくダウンロードできないとき**（zipが1KBもない、エラーが出るなど）は、[全部入りのzip（約5MB）](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main)を試してください。`download` フォルダの中に、アプリのzipが入っています。
 
-前の版は、downloadフォルダにあります（[ModelingSynth1](https://github.com/garage99/lyricon1_modeling/tree/main/download/ModelingSynth1) / [ModelingSynth2](https://github.com/garage99/lyricon1_modeling/tree/main/download/ModelingSynth2)）。ファイル名を押し、次の画面の右上にあるダウンロードのボタンを押してください。
-
 | 項目 | 内容 |
 |---|---|
 | 対応 | macOS 12以降 |
@@ -202,8 +200,6 @@ Software synthesizers for Mac and Windows: **ModelingSynth1** models the 1970s *
 **[ModelingSynth2_win-v0.2.4](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-windows.zip)**
 
 `_mac` is for Mac and `_win` is for Windows. Please read [the notes below](#windows) before using the Windows version. Each zip file is about 300–400 KB. If a download fails or the file is less than 1 KB, try [everything in one zip (about 5 MB)](https://codeload.github.com/garage99/lyricon1_modeling/zip/refs/heads/main). The apps are in its `download` folder.
-
-Previous versions are in the download folder ([ModelingSynth1](https://github.com/garage99/lyricon1_modeling/tree/main/download/ModelingSynth1) / [ModelingSynth2](https://github.com/garage99/lyricon1_modeling/tree/main/download/ModelingSynth2)). Click a file name, then the download button at the top right of the next page.
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. Windows version: Windows 10 or later, 64-bit.
 
