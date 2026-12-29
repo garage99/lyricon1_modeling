@@ -106,6 +106,10 @@ version 0.2では、起動するたびに、聞かずに確認していました
 4. 「システム設定」→「プライバシーとセキュリティ」を開き、下のほうにある「このまま開く」を押す
 5. もう一度確認が出たら「このまま開く」（または「開く」）を押す。パスワードを求められることがあります
 
+![Macで最初に開くときの3つの画面。1: 警告で「完了」を押す。2: 「プライバシーとセキュリティ」で「このまま開く」を押す。3: 確認で「このまま開く」を押す](images/first-launch.png)
+
+画像は、macOS 15の画面をもとに描いた見本です。macOSの版によって、見た目や文言が少し違います。ModelingSynth2も同じ手順です。
+
 次からは、ダブルクリックだけで起動します。くわしくは[Appleの説明](https://support.apple.com/ja-jp/102445)をご覧ください。
 
 ## 音の出し方
@@ -261,7 +265,12 @@ Please tell us in [Issues](../../issues) whether it worked, with your Windows ve
 
 1. Open the zip and move the app to your Applications folder.
 2. Double-click the app. When the warning appears, click **Done** (not "Move to Trash").
-3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**, then confirm.
+3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+4. When asked again, click **Open Anyway** (or **Open**). You may be asked for your password.
+
+![The three screens when you first open the app on a Mac. 1: click Done in the warning. 2: click Open Anyway in Privacy & Security. 3: click Open Anyway to confirm](images/first-launch-en.png)
+
+The picture is an illustration based on macOS 15. The look and wording vary slightly between macOS versions. The steps are the same for ModelingSynth2.
 
 **Making sound.** Click the on-screen keyboard to try it. Open the gear at the top right to choose your MIDI input and audio output. Breath is read from CC2 or CC11 automatically; without either, key velocity is used. Choose pitch bend or a CC for the lip under Settings → Lip. `Panic` stops all sound. The CPU meter next to it (from 0.2.2) shows the load of the sound engine: it turns red above 80%, and sound breaks up above 100%.
 
