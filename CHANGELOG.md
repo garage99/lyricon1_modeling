@@ -35,6 +35,7 @@
 - 「起動のしかた」に、Macで最初に開くときの3つの画面の見本を追加（日本語・英語）
 - 「プリセットを切り替える」と「外部のMIDIつまみで動かす」の説明を外した。アプリの機能は変わらない（日本語・英語）
 - Windows版の説明を短くし、注意書きを追記（日本語・英語）
+- 「version 0.1 から新しくするとき」を外し、「更新の確認と通信」の見出しを「アップデートについて」に変更（日本語・英語）
 
 **English**
 
@@ -45,6 +46,7 @@
 - Replaced the screenshots in the README and on page 2 of the manual
 - Added a picture of the three first-launch screens on a Mac to the README (Japanese and English)
 - Removed the “Switching presets” and “External MIDI knobs” sections from the README (the features in the apps are unchanged), and shortened and updated the notes on the Windows versions
+- Removed “Updating from version 0.1” from the README and renamed “Update check and network use” to “About updates”
 - First trial version of ModelingSynth2 for Windows, with the same contents as the Mac version 0.2.4 (build 14)
 - Download links are now labeled like “ModelingSynth1_mac-v0.2.4” (the zip file names are unchanged), previous versions are no longer listed (versions before 0.2.4 were withdrawn on 2026-12-29), and the Windows versions are no longer labeled “trial”
 

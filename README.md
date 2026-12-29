@@ -47,13 +47,7 @@
 2. 出てきたフォルダの中の `ModelingSynth1.exe`（または `ModelingSynth2.exe`）をダブルクリックする
 3. 「WindowsによってPCが保護されました」と出たら、「詳細情報」→「実行」を押す。署名のないアプリなので出る警告です
 
-## version 0.1 から新しくするとき
-
-- 新しい「ModelingSynth1」「ModelingSynth2」を「アプリケーション」フォルダに入れてください。名前が違うので、**0.1のアプリは残ります**。終了してからゴミ箱に入れてください
-- 保存した音色と設定は、そのまま引き継がれます
-- ほかのアプリからMIDIで鳴らしているときは、つなぎ先を `ModelingSynth1` / `ModelingSynth2` に選び直してください
-
-## 更新の確認と通信
+## アップデートについて
 
 アプリがインターネットに接続するのは、新しい版があるかを確かめるときだけです。
 
@@ -165,9 +159,7 @@ Software synthesizers for Mac and Windows: **ModelingSynth1** models the 1970s *
 
 **About the names.** In version 0.2 the apps were renamed to ModelingSynth1 and ModelingSynth2. These are temporary names while we check whether we have the right to use the previous name, so they may change again.
 
-**Updating from version 0.1.** The 0.1 app stays on your Mac under its old name, so quit it and move it to the Trash. Your saved presets and settings carry over. If another app sends MIDI to it, choose `ModelingSynth1` or `ModelingSynth2` as the destination again.
-
-**Update check and network use.** The app goes online only to check for a new version.
+**About updates.** The app goes online only to check for a new version.
 
 - On first launch it asks whether to check at startup. It does not connect until you answer.
 - Change this any time in the menu bar: **Updates → Check at Startup and Notify Me**. To check yourself, choose **Updates → Check for Updates…**
