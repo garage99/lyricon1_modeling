@@ -31,44 +31,21 @@
 
 ## Windows版
 
-音の計算と画面は、同じ番号のMac版と同じものを使っています。
-
 > **ご注意（Windows版）**
 >
+> - ビルドできるかを試しただけなので、今後のアップデートは期待しないでください
+> - 音色は保存できません
+> - プラグイン版のリリース予定はありません
 > - Lenovo ThinkPad P14s（第10世代 Core i5 1.7GHz）で簡易テストをしました
-> - ModelingSynth1: 内蔵スピーカーとヘッドフォン出力で、大きなレイテンシはありませんでした
-> - ModelingSynth2: 公開前の試し版でテストし、音が替わるときの切れ目のほかに問題はありませんでした。切れ目は、公開した版で直しました
+>   - ModelingSynth1: 内蔵スピーカーとヘッドフォン出力で、大きなレイテンシはありませんでした
+>   - ModelingSynth2: 公開前の試し版で、音が替わるときの切れ目のほかに問題はありませんでした。切れ目は、公開した版で直しました
 > - 自己判断でお使いください
-
-**どこまで確かめたか**
-
-- 0.2.4の起動と画面の表示は、GitHubのWindowsマシン（Windows Server 2025）で確認しました
-- ModelingSynth1の簡易テストは、Windows 11で、0.2.3を仕上げる前の試し版を使って行いました。起動、ウインドコントローラー（MWiC）の接続、演奏を確認し、音の遅れは設定の表示で約12ミリ秒でした。音の出し方は0.2.4でも同じです
-- 音の計算は、Mac版と同じプログラムを使い、Windowsでの結果がLinuxで動かした結果と一致しました
-
-**まだ確かめていないこと**
-
-- ほかのパソコン、Windows 10、ほかのMIDI機器
-- ModelingSynth2の公開した版で、音の切れ目が直っていること（計算では確認しました）
-- 0.2.4で加わったプログラムチェンジでの切り替えを、実際のMIDI機器で使うこと
-- メニューの「音」→「遅れを最小にする」の動作。オンの間は、ほかのアプリの音が止まります。初めて使うときは音量を下げておいてください
 
 **起動のしかた**
 
 1. zipを右クリックして「すべて展開」を選ぶ（zipの中から直接開くと動きません）
 2. 出てきたフォルダの中の `ModelingSynth1.exe`（または `ModelingSynth2.exe`）をダブルクリックする
 3. 「WindowsによってPCが保護されました」と出たら、「詳細情報」→「実行」を押す。署名のないアプリなので出る警告です
-
-**Mac版と違うところ**
-
-- ほかのアプリからMIDIを受けるための仮想ポートはありません
-- MIDI機器をほかのアプリが使っていると、つながらないことがあります。そのアプリを終了してから、開き直してください
-- 画面が出ないときは、Microsoftの [WebView2 ランタイム](https://developer.microsoft.com/microsoft-edge/webview2/consumer/)（無料）が必要です。Windows 11には最初から入っています
-- 設定は、右上の歯車か `Ctrl+,` で開きます
-- 音の遅れとCPUの負荷は、パソコンによって変わります。遅れの目安は、設定の `Audio Output` の下に出ます
-- 設定は `%APPDATA%\ModelingSynth1` と `%APPDATA%\ModelingSynth2` に保存します
-
-動いたか動かなかったかを、[Issues](../../issues)で教えてもらえると助かります。Windowsの版と、つないだMIDI機器の名前もお願いします。
 
 ## version 0.1 から新しくするとき
 
@@ -121,43 +98,6 @@ version 0.2では、起動するたびに、聞かずに確認していました
 - **音が止まらないとき:** `Panic` を押します
 - **CPUのメーター:** `Panic` の横に、音の計算の負荷が出ます（version 0.2.2から）。80%を超えると赤くなり、100%を超えると音が途切れます
 
-## プリセットを切り替える（version 0.2.4から）
-
-- **矢印:** プリセット名の横の上下の矢印で、前後のプリセットに移ります。端まで行くと、反対の端に移ります
-- **MIDIで切り替える:** 設定の「MIDI設定」にある「プログラムチェンジを受ける」を「オン」にします。最初は「オフ」です
-  - **プログラムチェンジ:** 番号でプリセットを選びます
-  - **CC96とCC97:** CC96で次へ、CC97で前へ移ります。1以上の値を受けるたびに1つ動きます
-- 「MIDI ch」でチャンネルを選んでいるときは、そのチャンネルだけを受けます
-
-番号は、プリセットの一覧の上からの順番です。一覧にない番号を受けても、何も変わりません。
-
-| アプリ | 番号（1から数える場合） | 番号（0から数える場合） | プリセット |
-|---|---|---|---|
-| ModelingSynth1 | 1〜11 | 0〜10 | Manual Preset |
-| | 12から | 11から | User Preset（一覧の順） |
-| ModelingSynth2 | 1〜8 | 0〜7 | Manual Preset |
-| | 9〜19 | 8〜18 | Factory Preset |
-| | 20から | 19から | User Preset（一覧の順） |
-
-番号を1から数えるか0から数えるかは、コントローラーによって違います。
-
-## 外部のMIDIつまみで動かす（ModelingSynth1）
-
-version 0.2.2から、Launch Control 3などのMIDIコントローラーで、画面のつまみを動かせます。コントローラー側を、**チャンネル16**の次のCC番号に設定してください。
-
-| CC | 番号の順に |
-|---|---|
-| 20〜27 | glissando, timbre, reed overtones, wind threshold, filter attack, timbre attack, portamento, loudness |
-| 30〜37 | w1, w.o. gain, w2, w3, w4, tone color threshold, tone color content, mixer |
-| 40〜47 | f1, f2, f3, f4, f5, tuning, sens, volume |
-| 50〜56 | s1, s2, s3, s4, s5, reverb, delay |
-| 80〜86 | key, range, filters, mouthpiece in/out, basic overtones in/out, リバーブの種類, ディレイの種類 |
-
-- **つまみ（20〜56）:** 初期値は、回した分だけ動くRelativeです。64が中心で、65なら右へ1、63なら左へ1動きます。0〜127の位置で動かすときは、設定の一番下の「その他」にある「外部つまみ」で「位置どおり（Absolute）」を選びます（version 0.2.2では「MIDI設定」の中にあります）
-- **ボタン（80〜86）:** 64以上の値を受けるたびに、次の位置へ進みます。押したときだけ127を送る設定（Momentary）にしてください
-- **使わないとき:** 同じ「外部つまみ」を「使わない」にすると、これらのCCは音源へそのまま届きます
-- Launch Control 3の実機では、まだ動作を確認していません。うまく動かないときは[Issues](../../issues)で教えてください
-
 ## 説明書
 
 **[ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf)**（「ModelingSynth1」の説明書、52ページ）
@@ -205,44 +145,21 @@ Software synthesizers for Mac and Windows: **ModelingSynth1** models the 1970s *
 
 ### Windows
 
-Each app uses the same sound engine and screen as the Mac version with the same number.
-
 > **Please note (Windows versions)**
 >
+> - These were made only to see whether the apps could be built for Windows, so please do not expect future updates.
+> - Presets cannot be saved.
+> - There are no plans to release a plug-in version.
 > - Briefly tested on a Lenovo ThinkPad P14s (10th-generation Core i5, 1.7 GHz).
-> - ModelingSynth1: there was no significant latency through the built-in speakers or the headphone output.
-> - ModelingSynth2: tested with a build made before release. The only problem was a short gap when the note changed, which is fixed in the released version.
+>   - ModelingSynth1: there was no significant latency through the built-in speakers or the headphone output.
+>   - ModelingSynth2: tested with a build made before release. The only problem was a short gap when the note changed, which is fixed in the released version.
 > - Please use it at your own discretion.
-
-**What has been checked**
-
-- Startup and the screen of version 0.2.4 of both apps were checked on a GitHub Windows machine (Windows Server 2025).
-- The brief test of ModelingSynth1 was done on Windows 11 with a test build made just before 0.2.3: startup, connecting a wind controller (MWiC) and playing all worked. The settings showed a latency of about 12 ms. Sound output works the same way in 0.2.4.
-- The sound engine is the same code as the Mac version. Its results on Windows matched the same code run on Linux.
-
-**Not checked yet**
-
-- Other PCs, Windows 10 and other MIDI devices.
-- That the gap between notes is gone in the released ModelingSynth2 on a real PC (it was confirmed by calculation).
-- Switching presets with Program Change (new in 0.2.4) from a real MIDI device.
-- **Sound → Minimum Latency** in the menu bar. It silences other apps while it is on. Turn the volume down before you try it for the first time.
 
 **How to start**
 
 1. Right-click the zip and choose **Extract All** (the app does not run from inside the zip).
 2. Open the extracted folder and double-click `ModelingSynth1.exe` (or `ModelingSynth2.exe`).
 3. If "Windows protected your PC" appears, click **More info**, then **Run anyway**. It appears because the app is not signed.
-
-**Differences from the Mac version**
-
-- There is no virtual MIDI port for receiving MIDI from other apps.
-- A MIDI device may not connect while another app is using it. Close that app and open ModelingSynth again.
-- If the window does not appear, install Microsoft's free [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/consumer/). Windows 11 already includes it.
-- Open the settings with the gear at the top right or `Ctrl+,`.
-- Latency and CPU load depend on your PC. The settings show the latency under `Audio Output`.
-- Settings are stored in `%APPDATA%\ModelingSynth1` and `%APPDATA%\ModelingSynth2`.
-
-Please tell us in [Issues](../../issues) whether it worked, with your Windows version and MIDI device.
 
 ### About both apps
 
@@ -271,37 +188,6 @@ The picture is an illustration based on macOS 15. The look and wording vary slig
 **Making sound.** Click the on-screen keyboard to try it. Open the gear at the top right to choose your MIDI input and audio output. Breath is read from CC2 or CC11 automatically; without either, key velocity is used. Choose pitch bend or a CC for the lip under Settings → Lip. `Panic` stops all sound. The CPU meter next to it (from 0.2.2) shows the load of the sound engine: it turns red above 80%, and sound breaks up above 100%.
 
 **Model (ModelingSynth1, from 0.2.3).** Choose it under Settings → Sound Engine. “Circuit modeling” (default) sounds the same as before. “Matched to hardware” brings the tone color waveform and the loudness distortion closer to recordings and descriptions of the original instrument.
-
-**Switching presets (from 0.2.4).** The up and down arrows next to the preset name move to the previous or next preset, wrapping around at the ends. To switch over MIDI, set Settings → MIDI Settings → Receive Program Change to On (it is Off by default):
-
-- **Program Change** selects a preset by number. Numbers that are not in the list do nothing.
-- **CC96** moves to the next preset and **CC97** to the previous one, each time a value of 1 or more arrives.
-- If you chose a channel under MIDI ch, only that channel is received.
-
-Numbers follow the order of the preset list. Some controllers count from 1 and others from 0:
-
-| App | Counting from 1 | Counting from 0 | Presets |
-|---|---|---|---|
-| ModelingSynth1 | 1–11 | 0–10 | Manual Presets |
-| | 12 and up | 11 and up | User Presets, in list order |
-| ModelingSynth2 | 1–8 | 0–7 | Manual Presets |
-| | 9–19 | 8–18 | Factory Presets |
-| | 20 and up | 19 and up | User Presets, in list order |
-
-**External MIDI knobs (ModelingSynth1).** From version 0.2.2 a MIDI controller such as Launch Control 3 can turn the on-screen knobs. Set it to send these CC numbers on **channel 16**:
-
-| CC | In order |
-|---|---|
-| 20–27 | glissando, timbre, reed overtones, wind threshold, filter attack, timbre attack, portamento, loudness |
-| 30–37 | w1, w.o. gain, w2, w3, w4, tone color threshold, tone color content, mixer |
-| 40–47 | f1, f2, f3, f4, f5, tuning, sens, volume |
-| 50–56 | s1, s2, s3, s4, s5, reverb, delay |
-| 80–86 | key, range, filters, mouthpiece in/out, basic overtones in/out, reverb type, delay type |
-
-- **Knobs (20–56)** use Relative mode by default: 64 is the center, 65 turns right by 1 and 63 turns left by 1. For controllers that send positions 0–127, choose Settings → Other → External knobs → Absolute (in 0.2.2 it is under MIDI Settings).
-- **Buttons (80–86)** step to the next position each time a value of 64 or more arrives. Set them to Momentary.
-- Choose Off in the same setting to pass these CCs to the sound engine instead.
-- This has not been tested on a real Launch Control 3 yet. Please report problems in [Issues](../../issues).
 
 **Manual (ModelingSynth1).** [ModelingSynth1_SoundMaking_EN.pdf](ModelingSynth1_SoundMaking_EN.pdf), 52 pages: every control, how the filters and WOT work, and how to make square, sine, triangle and sawtooth waves. A [Japanese version](ModelingSynth1_SoundMaking.pdf) is also available. There is no manual for ModelingSynth2 yet.
 
