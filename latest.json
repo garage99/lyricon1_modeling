@@ -14,12 +14,10 @@
     "version": "0.2.5",
     "notes": {
       "ja": [
-        "Appleのセキュリティチェックを通過しました。初めて開くときも、システム設定での許可は要りません。",
-        "音をつなげて吹いても、音が替わるたびに鳴り直すように聞こえるのを直しました"
+        "Appleのセキュリティチェックを通過しました。初めて開くときも、システム設定での許可は要りません。"
       ],
       "en": [
-        "Passed Apple's security check. No need to allow the app in System Settings, even the first time you open it",
-        "Fixed: slurred notes no longer sound retriggered at every note change"
+        "Passed Apple's security check. No need to allow the app in System Settings, even the first time you open it"
       ]
     }
   },
