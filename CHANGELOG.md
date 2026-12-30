@@ -2,6 +2,23 @@
 
 アプリと、説明書 [ModelingSynth1_SoundMaking.pdf](ModelingSynth1_SoundMaking.pdf) の記録です。新しいものを上に書きます。
 
+## version 0.2.5
+
+### アプリ（ModelingSynth1・ModelingSynth2、Mac版）
+
+- Appleのセキュリティチェックを通過した（開発者の証明書で署名し、公証を受けた）。初めて開くときも、システム設定での許可は要らない
+- 音と機能は0.2.4と同じ
+- Windows版は0.2.4のまま
+
+### 公開ページ
+
+- 「起動のしかた」を短くし、許可の操作の説明と画面の見本を外した（日本語・英語）
+
+**English**
+
+- ModelingSynth1 and ModelingSynth2 (Mac) have now passed Apple's security check (signed with a developer certificate and notarized), so you no longer need to allow them in System Settings the first time you open them. The sound and features are the same as in 0.2.4. The Windows versions stay at 0.2.4
+- Shortened the first-launch instructions in the README and removed the pictures
+
 ## version 0.2.4
 
 ### アプリ（ModelingSynth1・ModelingSynth2、Mac版）

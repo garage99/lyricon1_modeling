@@ -10,9 +10,9 @@
 
 ## ダウンロード
 
-**[ModelingSynth1_mac-v0.2.4](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-mac.zip)**
+**[ModelingSynth1_mac-v0.2.5](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.5-mac.zip)**
 
-**[ModelingSynth2_mac-v0.2.4](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)**
+**[ModelingSynth2_mac-v0.2.5](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.5-mac.zip)**
 
 **[ModelingSynth1_win-v0.2.4](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-windows.zip)**
 
@@ -67,19 +67,11 @@ version 0.2では、起動するたびに、聞かずに確認していました
 
 ## 起動のしかた
 
-このアプリはAppleの公証を受けていないため、**最初の1回だけ**次の操作が必要です。
-
 1. ダウンロードしたzipをダブルクリックして開く
 2. 出てきたアプリを「アプリケーション」フォルダに入れる
-3. アプリをダブルクリックする。警告が出たら「完了」を押す（**「ゴミ箱に入れる」は押さない**）
-4. 「システム設定」→「プライバシーとセキュリティ」を開き、下のほうにある「このまま開く」を押す
-5. もう一度確認が出たら「このまま開く」（または「開く」）を押す。パスワードを求められることがあります
+3. アプリをダブルクリックする。最初の1回だけ確認が出るので、「開く」を押す
 
-![Macで最初に開くときの3つの画面。1: 警告で「完了」を押す。2: 「プライバシーとセキュリティ」で「このまま開く」を押す。3: 確認で「このまま開く」を押す](images/first-launch.png)
-
-画像は、macOS 15の画面をもとに描いた見本です。macOSの版によって、見た目や文言が少し違います。ModelingSynth2も同じ手順です。
-
-次からは、ダブルクリックだけで起動します。くわしくは[Appleの説明](https://support.apple.com/ja-jp/102445)をご覧ください。
+Mac版は、version 0.2.5からAppleのセキュリティチェックを通過しています。
 
 ## 音の出し方
 
@@ -125,9 +117,9 @@ version 0.2では、起動するたびに、聞かずに確認していました
 
 Software synthesizers for Mac and Windows: **ModelingSynth1** models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram, and **ModelingSynth2** models the **Lyricon II**. Play them with a wind controller or a MIDI keyboard. The apps are shown in English unless your Mac is set to Japanese.
 
-**[ModelingSynth1_mac-v0.2.4](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-mac.zip)**
+**[ModelingSynth1_mac-v0.2.5](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.5-mac.zip)**
 
-**[ModelingSynth2_mac-v0.2.4](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.4-mac.zip)**
+**[ModelingSynth2_mac-v0.2.5](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth2/ModelingSynth2-0.2.5-mac.zip)**
 
 **[ModelingSynth1_win-v0.2.4](https://garage99.github.io/lyricon1_modeling/download/ModelingSynth1/ModelingSynth1-0.2.4-windows.zip)**
 
@@ -166,16 +158,10 @@ Software synthesizers for Mac and Windows: **ModelingSynth1** models the 1970s *
 - It connects to GitHub to read the latest version number and what changed. GitHub receives your IP address and the app's name. Your presets, settings and playing are never sent.
 - Version 0.2 checked at every startup without asking. From 0.2.1 you can choose.
 
-**First launch.** The app is not notarized by Apple, so you need to allow it once:
+**First launch.** From version 0.2.5, the Mac apps have passed Apple's security check (notarization).
 
 1. Open the zip and move the app to your Applications folder.
-2. Double-click the app. When the warning appears, click **Done** (not "Move to Trash").
-3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
-4. When asked again, click **Open Anyway** (or **Open**). You may be asked for your password.
-
-![The three screens when you first open the app on a Mac. 1: click Done in the warning. 2: click Open Anyway in Privacy & Security. 3: click Open Anyway to confirm](images/first-launch-en.png)
-
-The picture is an illustration based on macOS 15. The look and wording vary slightly between macOS versions. The steps are the same for ModelingSynth2.
+2. Double-click the app. macOS asks you to confirm the first time only, so click **Open**.
 
 **Making sound.** Click the on-screen keyboard to try it. Open the gear at the top right to choose your MIDI input and audio output. Breath is read from CC2 or CC11 automatically; without either, key velocity is used. Choose pitch bend or a CC for the lip under Settings → Lip. `Panic` stops all sound. The CPU meter next to it (from 0.2.2) shows the load of the sound engine: it turns red above 80%, and sound breaks up above 100%.
 
