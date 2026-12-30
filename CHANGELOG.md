@@ -10,6 +10,11 @@
 - 音と機能は0.2.4と同じ
 - Windows版は0.2.4のまま
 
+### ModelingSynth2のMac版の差し替え（2026-12-30、ビルド17）
+
+- 設定の「Lip」をピッチベンドにして、VCOの `Mode` を `reed` にしたとき、吹き始めの音程がずれるのを修正。ピッチベンドが中央なら、`Modulation` の位置に関係なく正しい音程で鳴る。ModelingSynth1と同じ動き
+- 版の番号は0.2.5のまま。先に出した0.2.5を使っている場合は、アプリにお知らせが出ないので、もう一度ダウンロードしてください
+
 ### 公開ページ
 
 - 「起動のしかた」を短くし、許可の操作の説明と画面の見本を外した（日本語・英語）
@@ -17,6 +22,7 @@
 **English**
 
 - ModelingSynth1 and ModelingSynth2 (Mac) have now passed Apple's security check (signed with a developer certificate and notarized), so you no longer need to allow them in System Settings the first time you open them. The sound and features are the same as in 0.2.4. The Windows versions stay at 0.2.4
+- ModelingSynth2 (Mac) was replaced on 2026-12-30 (build 17, still version 0.2.5): notes no longer start out of tune when Lip is set to Pitch Bend and a VCO's `Mode` is set to `reed`. With pitch bend centered, notes play in tune at any `Modulation` setting, as in ModelingSynth1. If you have the earlier 0.2.5, the app will not notify you, so please download it again
 - Shortened the first-launch instructions in the README and removed the pictures
 
 ## version 0.2.4
