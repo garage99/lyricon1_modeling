@@ -14,10 +14,12 @@
     "version": "0.2.5",
     "notes": {
       "ja": [
-        "Appleのセキュリティチェックを通過しました。初めて開くときも、システム設定での許可は要りません。"
+        "Appleのセキュリティチェックを通過しました。初めて開くときも、システム設定での許可は要りません。",
+        "「Lip」をピッチベンドにして、VCOのModeをReedにしたとき、吹き始めの音程がずれるのを直しました"
       ],
       "en": [
-        "Passed Apple's security check. No need to allow the app in System Settings, even the first time you open it"
+        "Passed Apple's security check. No need to allow the app in System Settings, even the first time you open it",
+        "Fixed: notes started out of tune when Lip was set to Pitch Bend and a VCO's Mode was set to Reed"
       ]
     }
   },
